@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-11-29",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-11-29T06:57:35+00:00",
+    "summary": "Rebuilt on the REAL AFCAT 02/2026 papers (both shifts): split 30 English / 25 GA / 20 Numerical / 25 Reasoning, same question templates in the same order, GA in statement/match/assertion style. Main bets: new IAF chief, Tarang Shakti, Pralay, BRICS-2026; bells-LCM, watchtower heights, partnership; coded inequality, dice, clock-angle templates.",
+    "questions": 100,
+    "avg_confidence": 0.71
+  },
+  {
     "id": "2026-11-28",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-11-28T16:37:50+00:00",
