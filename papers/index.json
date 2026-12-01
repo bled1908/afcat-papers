@@ -1,5 +1,21 @@
 [
   {
+    "id": "2026-12-01",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-01T12:46:02+00:00",
+    "summary": "1 Dec paper: EdCIL 30/25/20/25 template held; all items fresh. New current-affairs bets: BSF Raising Day (1 Dec) and Navy Day/Operation Trident (4 Dec), MAHASAGAR from the Sahayata Setu speech, Gukesh's challenger Sindarov, Harimau Shakti, Pitch Black. Core kept: IAF chief, gallantry awards, Siachen operations, LCM, heights and distances, coded inequality, dice, clock, ranking.",
+    "questions": 100,
+    "avg_confidence": 0.7
+  },
+  {
+    "id": "2026-11-30",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-01T12:41:08+00:00",
+    "summary": "Catch-up paper for 30 Nov: same 30/25/20/25 EdCIL template as 29 Nov with fresh items. New news: Sahayata Setu 2026 (Op Dost/Brahma), SAFF and Asian Champions Trophy wins, Gukesh-Sindarov title match. Core bets kept: service chiefs, exercise-country pairs, Sekhon PVC, bells-LCM, coded inequality, dice and clock templates.",
+    "questions": 100,
+    "avg_confidence": 0.709
+  },
+  {
     "id": "2026-11-29",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-11-29T06:57:35+00:00",
