@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-05",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-04T18:46:51+00:00",
+    "summary": "5 Dec paper (today): EdCIL 30/25/20/25 template. New: India–Nepal Exercise Surya Kiran (20th, Saljhandi, to 8 Dec) vs the IAF Surya Kiran team, Navy Day 2026 (55th anniversary of Op Trident), Aero India 2027, current service chiefs vs 2025 office-holders. About a quarter of Numerical and static GK re-tests items printed in the 2019–2020 papers (user's Arihant book).",
+    "questions": 100,
+    "avg_confidence": 0.665
+  },
+  {
+    "id": "2026-12-04",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-04T18:43:47+00:00",
+    "summary": "4 Dec paper (catch-up): 30/25/20/25 EdCIL template. New current affairs: Navy Day 2026 theme 'Combat Ready, Cohesive and Self-Reliant' (single secondary source), Aero India 2027 (16th edition, Yelahanka, 8-12 Feb 2027), Army HQ moved to Shaurya Bhawan, BEML mine-burier contract. Numerical draws heavily on templates that ran through 2019-2020 papers (shadow poles, crossing time, three-vessel mixture, library percentages), now verified from the user's Arihant book.",
+    "questions": 100,
+    "avg_confidence": 0.667
+  },
+  {
+    "id": "2026-12-03",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-04T18:41:16+00:00",
+    "summary": "3 Dec paper (catch-up): same 30/25/20/25 EdCIL template. This paper deliberately re-tests items that appeared in AFCAT 2019-20 papers from the user's Arihant book (trains-crossing ratio asked in both 2020 shifts, NAME→OYPA coding, misread/replacement averages, Buland Darwaza, Mallet-polo, Objectives Resolution), since repeats of old items are cheap marks. Current affairs: DRDO Chairman Nayak, Navy Chief Swaminathan and the SSBN programme, India–Tanzania JDCC, Army Day/Bhairav battalion (Manorama Jan 2026).",
+    "questions": 100,
+    "avg_confidence": 0.692
+  },
+  {
+    "id": "2026-12-02",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-04T18:38:44+00:00",
+    "summary": "2 Dec paper (catch-up): EdCIL 30/25/20/25 template kept. New: four older AFCAT papers (2019-20, from the user's Arihant book) are now in the corpus, so static GK leans on templates that recur across 2019-26 (sports terms, books-authors, dams/rivers, Panipat/Haldighati) and classic Numerical templates (CP = SP of n articles, misread averages, boats). Current affairs: new DRDO Chairman Jagannath Nayak (2 Dec), CyberEx-2026, NDA 151st POP, CAS Dixit.",
+    "questions": 100,
+    "avg_confidence": 0.719
+  },
+  {
     "id": "2026-12-01",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-12-01T12:46:02+00:00",
