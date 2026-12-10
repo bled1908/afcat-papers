@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-10",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-10T17:31:42+00:00",
+    "summary": "10 Dec paper (today): EdCIL 30/25/20/25 template. New: ₹650 crore HAL contract for EO/IR systems on 32 Coast Guard Dorniers, three indigenous Coast Guard hovercraft (Chowgule, Goa), ICG DG Paramesh Sivamani, Oman's interest in the KAL drone, and the Geneva world title match (Sindarov leads Gukesh 7–5 after Game 12). AMCA, Kaveri-on-Tejas, Wg Cdr Khushboo Gupta and the service chiefs stay as the high-confidence defence core.",
+    "questions": 100,
+    "avg_confidence": 0.652
+  },
+  {
+    "id": "2026-12-09",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-10T17:31:42+00:00",
+    "summary": "9 Dec paper: EdCIL 30/25/20/25 template. New bets: Kaveri engine trials on a Tejas Mk1 (GTRE), the AFA Combined Graduation Parade (Dundigal, Sword of Honour, 12 Dec), Tejas/Akash offered to the Philippines on top of its 2022 BrahMos deal, and DSC A21. AMCA and Wg Cdr Khushboo Gupta kept as the stable core.",
+    "questions": 100,
+    "avg_confidence": 0.655
+  },
+  {
+    "id": "2026-12-08",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-10T17:31:42+00:00",
+    "summary": "8 Dec paper: EdCIL 30/25/20/25 template. Main new bets: the AMCA prototype contract (Bharat Forge-BEML-Data Patterns, GE F414 for Mk1, 42 vs 29 squadrons) and Wg Cdr Khushboo Gupta, first woman to command an IAF operational flying unit (with Gp Capt Shaliza Dhami as the earlier first). BrahMos and exercise–country pairs kept as the stable defence core.",
+    "questions": 100,
+    "avg_confidence": 0.665
+  },
+  {
+    "id": "2026-12-07",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-10T17:31:42+00:00",
+    "summary": "7 Dec paper: EdCIL 30/25/20/25 template. New current affairs: Armed Forces Flag Day (since 1949, KSB fund, flag colours) and RISAT-1's re-entry on 6 Dec (first indigenous C-band SAR, PSLV-C19, 2012); DDR&D/DRDO split kept as an A-R item. Static GK rotated to monuments, INC founding, emergency articles and IAF display teams.",
+    "questions": 100,
+    "avg_confidence": 0.661
+  },
+  {
+    "id": "2026-12-06",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-10T17:31:42+00:00",
+    "summary": "6 Dec paper: EdCIL 30/25/20/25 template. New current affairs: Rafale Marine home base INS Dega, the revised DDR&D charter (Defence Secretary now heads DDR&D), NVS-03 in NavIC, HAL's UH-M naval helicopter, Project Himank. Static GK rotated to IAF history (first Indian CAS, aircraft names), lakes, dances and statement-pair polity.",
+    "questions": 100,
+    "avg_confidence": 0.662
+  },
+  {
     "id": "2026-12-05",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-12-04T18:46:51+00:00",

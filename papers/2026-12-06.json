@@ -1,0 +1,2034 @@
+{
+ "id": "2026-12-06",
+ "exam": "AFCAT 01/2027",
+ "generated_at": "2026-12-10T17:31:42+00:00",
+ "summary": "6 Dec paper: EdCIL 30/25/20/25 template. New current affairs: Rafale Marine home base INS Dega, the revised DDR&D charter (Defence Secretary now heads DDR&D), NVS-03 in NavIC, HAL's UH-M naval helicopter, Project Himank. Static GK rotated to IAF history (first Indian CAS, aircraft names), lakes, dances and statement-pair polity.",
+ "sections": [
+  {
+   "name": "Verbal Ability in English",
+   "questions": [
+    {
+     "id": "ENG-01",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Proverb substitution",
+     "difficulty": "medium",
+     "question": "Select the most appropriate proverb to substitute the bracketed words.\n\nThe instructor told the cadets to fix small faults at once, because [a problem dealt with early prevents bigger trouble later].",
+     "options": [
+      "all that glitters is not gold",
+      "too many cooks spoil the broth",
+      "empty vessels make the most noise",
+      "a stitch in time saves nine"
+     ],
+     "answer": 3,
+     "explanation": "A stitch in time saves nine.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Proverb substitution opens Shift 1.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-02",
+     "topic": "Sentence Completion",
+     "subtopic": "Double blank",
+     "difficulty": "medium",
+     "question": "Fill in the blanks with the most appropriate option.\n\nThe pilot ______ the controls calmly and ______ the aircraft to a safe landing.",
+     "options": [
+      "handed, guiding",
+      "held, guide",
+      "hold, guided",
+      "handled, guided"
+     ],
+     "answer": 3,
+     "explanation": "Parallel past tense verbs.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-03",
+     "topic": "Verbal Analogy",
+     "subtopic": "Worker : tool",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the word that best expresses a relationship similar to the given pair.\n\nSurgeon : Scalpel :: Carpenter : ______",
+     "options": [
+      "Wood",
+      "Furniture",
+      "Workshop",
+      "Saw"
+     ],
+     "answer": 3,
+     "explanation": "Worker : tool.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-04",
+     "topic": "Error Detection",
+     "subtopic": "Each of + plural noun",
+     "difficulty": "medium",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) Each of the cadets / (B) have been given / (C) a new uniform.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 1,
+     "explanation": "'Each of' takes a singular verb: 'has been given'. Error in B.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-05",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "S1-S6 with P, Q, R, S",
+     "difficulty": "medium",
+     "question": "The first and last sentences are given. Arrange P, Q, R and S in the correct order.\n\nS1: The Indian Air Force was formed on 8 October 1932.\nP: Its first flight had just four Westland Wapiti aircraft.\nQ: The force grew rapidly during the Second World War.\nR: For its wartime service it was given the prefix 'Royal'.\nS: After 1950, when India became a republic, the prefix was dropped.\nS6: Today it is one of the largest air forces in the world.",
+     "options": [
+      "PQRS",
+      "QPRS",
+      "PRQS",
+      "QRPS"
+     ],
+     "answer": 0,
+     "explanation": "Beginning (P) → growth in WWII (Q) → 'Royal' (R) → dropped in 1950 (S).",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-06",
+     "topic": "Synonyms",
+     "subtopic": "Contextual synonym",
+     "difficulty": "medium",
+     "question": "Choose the word closest in meaning to the bracketed word.\n\nThe commander's [laconic] reply ended the discussion.",
+     "options": [
+      "Angry",
+      "Polite",
+      "Confused",
+      "Brief"
+     ],
+     "answer": 3,
+     "explanation": "Laconic = using very few words.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Harder vocabulary in 2026.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-07",
+     "topic": "Antonyms",
+     "subtopic": "Hard vocabulary",
+     "difficulty": "medium",
+     "question": "Choose the word which is opposite in meaning to the given word.\n\nLOQUACIOUS",
+     "options": [
+      "Taciturn",
+      "Talkative",
+      "Garrulous",
+      "Chatty"
+     ],
+     "answer": 0,
+     "explanation": "Loquacious = talkative.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Harder vocabulary in 2026.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-08",
+     "topic": "Sentence Transformation",
+     "subtopic": "Complex to simple",
+     "difficulty": "medium",
+     "question": "Choose the option that best transforms the complex sentence into a simple sentence without changing its meaning.\n\nAs soon as the siren sounded, the pilots ran to their aircraft.",
+     "options": [
+      "The siren sounded and the pilots ran to their aircraft.",
+      "On hearing the siren, the pilots ran to their aircraft.",
+      "The pilots ran to their aircraft because the siren sounded.",
+      "When the siren sounded, the pilots ran to their aircraft."
+     ],
+     "answer": 1,
+     "explanation": "Adverb clause → participial phrase.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Complex-to-simple twice per shift.",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-09",
+     "topic": "Sentence Completion",
+     "subtopic": "Vocabulary in context",
+     "difficulty": "medium",
+     "question": "Fill in the blank with the most appropriate word.\n\nThe rescue team worked ______ through the night to reach the trapped villagers.",
+     "options": [
+      "carelessly",
+      "lazily",
+      "tirelessly",
+      "rarely"
+     ],
+     "answer": 2,
+     "explanation": "Tirelessly = without stopping.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-10",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "Parts of a sentence",
+     "difficulty": "medium",
+     "question": "Arrange the parts to form a meaningful sentence.\n\nThe young officer\nP: to the senior commander\nQ: presented his report\nR: after the exercise\nS: with great confidence",
+     "options": [
+      "QSPR",
+      "PQSR",
+      "RQPS",
+      "QPSR"
+     ],
+     "answer": 3,
+     "explanation": "The young officer presented his report (Q) to the senior commander (P) with great confidence (S) after the exercise (R).",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-11",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Proverb meaning",
+     "difficulty": "easy",
+     "question": "Choose the option which best expresses the meaning of the given proverb.\n\nOne swallow does not make a summer.",
+     "options": [
+      "A single sign is not proof of a trend",
+      "Birds fly south in summer",
+      "Summer comes once a year",
+      "Small things are useless"
+     ],
+     "answer": 0,
+     "explanation": "One instance proves nothing.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-12",
+     "topic": "One Word Substitution",
+     "subtopic": "Persons (Word Power)",
+     "difficulty": "medium",
+     "question": "Choose the option which best replaces the given group of words.\n\nA person who hates mankind",
+     "options": [
+      "Philanthropist",
+      "Misanthrope",
+      "Misogynist",
+      "Altruist"
+     ],
+     "answer": 1,
+     "explanation": "Misanthrope (Word Power: anthropos = man).",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/",
+      "Norman Lewis, Word Power Made Easy (user's my_resources)"
+     ]
+    },
+    {
+     "id": "ENG-13",
+     "topic": "Sentence Completion",
+     "subtopic": "Preposition",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the most appropriate option.\n\nThe squadron has been stationed at Jodhpur ______ 2019.",
+     "options": [
+      "for",
+      "from",
+      "since",
+      "by"
+     ],
+     "answer": 2,
+     "explanation": "Point of time with present perfect → since.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-14",
+     "topic": "One Word Substitution",
+     "subtopic": "Places",
+     "difficulty": "easy",
+     "question": "Choose the option which best replaces the given group of words.\n\nA place where aircraft are kept and repaired",
+     "options": [
+      "Arsenal",
+      "Dock",
+      "Garage",
+      "Hangar"
+     ],
+     "answer": 3,
+     "explanation": "Hangar.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-15",
+     "topic": "Error Detection",
+     "subtopic": "Comparative",
+     "difficulty": "medium",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) He is senior / (B) than me / (C) in the squadron.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 1,
+     "explanation": "'Senior' takes 'to': senior to me. Error in B.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-16",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Idiom meaning",
+     "difficulty": "medium",
+     "question": "Choose the option which best expresses the meaning of the given idiom.\n\nTo turn a deaf ear",
+     "options": [
+      "To ignore deliberately",
+      "To become deaf",
+      "To listen carefully",
+      "To speak loudly"
+     ],
+     "answer": 0,
+     "explanation": "Refuse to listen.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-17",
+     "topic": "Homonyms",
+     "subtopic": "Principal/principle",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the correct word.\n\nHonesty is a ______ every officer must live by.",
+     "options": [
+      "principal",
+      "principle",
+      "principally",
+      "principled"
+     ],
+     "answer": 1,
+     "explanation": "Principle = rule; principal = head / main.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-18",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Phrasal verb",
+     "difficulty": "medium",
+     "question": "Fill in the blank with the correct phrasal verb.\n\nThe mission was ______ because of bad weather.",
+     "options": [
+      "called on",
+      "called up",
+      "called off",
+      "called in"
+     ],
+     "answer": 2,
+     "explanation": "Call off = cancel.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-19",
+     "topic": "Synonyms",
+     "subtopic": "Vocabulary",
+     "difficulty": "medium",
+     "question": "Choose the word closest in meaning to the given word.\n\nINTREPID",
+     "options": [
+      "Careless",
+      "Weak",
+      "Hesitant",
+      "Fearless"
+     ],
+     "answer": 3,
+     "explanation": "Intrepid = fearless.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-20",
+     "topic": "Sentence Transformation",
+     "subtopic": "Active to passive",
+     "difficulty": "medium",
+     "question": "Choose the correct passive form.\n\nThe Air Chief reviewed the parade.",
+     "options": [
+      "The parade was reviewed by the Air Chief.",
+      "The parade is reviewed by the Air Chief.",
+      "The parade had been reviewed by the Air Chief.",
+      "The parade was being reviewed by the Air Chief."
+     ],
+     "answer": 0,
+     "explanation": "Simple past → was + V3.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-21",
+     "topic": "Error Detection",
+     "subtopic": "Article",
+     "difficulty": "easy",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) He is / (B) an university graduate / (C) from Pune.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 1,
+     "explanation": "'University' begins with a 'yoo' sound → 'a university'. Error in B.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-22",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "Parts of a sentence",
+     "difficulty": "medium",
+     "question": "Arrange the parts to form a meaningful sentence.\n\nThe helicopter\nP: the injured climbers\nQ: lifted\nR: to the base hospital\nS: from the glacier",
+     "options": [
+      "QSPR",
+      "QPSR",
+      "PQSR",
+      "QPRS"
+     ],
+     "answer": 1,
+     "explanation": "The helicopter lifted (Q) the injured climbers (P) from the glacier (S) to the base hospital (R).",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-23",
+     "topic": "One Word Substitution",
+     "subtopic": "Speech",
+     "difficulty": "medium",
+     "question": "Choose the option which best replaces the given group of words.\n\nA speech delivered without preparation",
+     "options": [
+      "Soliloquy",
+      "Monologue",
+      "Extempore",
+      "Epilogue"
+     ],
+     "answer": 2,
+     "explanation": "Extempore.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/",
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "ENG-24",
+     "topic": "One Word Substitution",
+     "subtopic": "Rule",
+     "difficulty": "medium",
+     "question": "Choose the option which best replaces the given group of words.\n\nGovernment by the wealthy",
+     "options": [
+      "Monarchy",
+      "Democracy",
+      "Bureaucracy",
+      "Plutocracy"
+     ],
+     "answer": 3,
+     "explanation": "Ploutos = wealth.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.65,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)",
+      "Norman Lewis, Word Power Made Easy (user's my_resources)"
+     ]
+    },
+    {
+     "id": "ENG-25",
+     "topic": "Reading Comprehension",
+     "subtopic": "Main idea",
+     "difficulty": "medium",
+     "question": "Read the passage and answer the question.\n\nMountain flying asks more of a pilot than speed or courage. The air is thin, so engines give less power and wings give less lift. Weather can close a valley in minutes, and there are few places to land if something goes wrong. For these reasons the best mountain pilots are not the boldest but the most patient: they study the winds, wait for the right moment and turn back without shame when the margin disappears.\n\nAccording to the passage, the best mountain pilots are",
+     "options": [
+      "the most patient",
+      "the boldest",
+      "the fastest",
+      "the youngest"
+     ],
+     "answer": 0,
+     "explanation": "Last sentence.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. RC of 3 Qs per shift.",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-26",
+     "topic": "Reading Comprehension",
+     "subtopic": "Detail",
+     "difficulty": "medium",
+     "question": "Read the passage and answer the question.\n\nMountain flying asks more of a pilot than speed or courage. The air is thin, so engines give less power and wings give less lift. Weather can close a valley in minutes, and there are few places to land if something goes wrong. For these reasons the best mountain pilots are not the boldest but the most patient: they study the winds, wait for the right moment and turn back without shame when the margin disappears.\n\nWhy do engines give less power in the mountains?",
+     "options": [
+      "The weather is cold",
+      "The air is thin",
+      "The valleys are narrow",
+      "The pilots are tired"
+     ],
+     "answer": 1,
+     "explanation": "Second sentence.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-27",
+     "topic": "Reading Comprehension",
+     "subtopic": "Assertion-Reason",
+     "difficulty": "hard",
+     "question": "Read the passage and answer the question.\n\nMountain flying asks more of a pilot than speed or courage. The air is thin, so engines give less power and wings give less lift. Weather can close a valley in minutes, and there are few places to land if something goes wrong. For these reasons the best mountain pilots are not the boldest but the most patient: they study the winds, wait for the right moment and turn back without shame when the margin disappears.\n\nAssertion (A): Mountain flying is risky.\nReason (R): There are few places to land if something goes wrong.",
+     "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+     ],
+     "answer": 0,
+     "explanation": "Both stated; R is one reason for A.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. 02/2026 RC opened with an A-R item.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-28",
+     "topic": "Cloze Test",
+     "subtopic": "Verb",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill in blank (X).\n\nDiscipline is often (X) with punishment, but in the armed forces it means something closer to trust. A soldier who keeps his rifle clean when no one is watching can be (Y) on when everyone is watching. Small habits, repeated daily, (Z) the character that holds under fire.",
+     "options": [
+      "rewarded",
+      "replaced",
+      "confused",
+      "compared"
+     ],
+     "answer": 2,
+     "explanation": "Often confused with punishment.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-29",
+     "topic": "Cloze Test",
+     "subtopic": "Phrasal",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill in blank (Y).\n\nDiscipline is often (X) with punishment, but in the armed forces it means something closer to trust. A soldier who keeps his rifle clean when no one is watching can be (Y) on when everyone is watching. Small habits, repeated daily, (Z) the character that holds under fire.",
+     "options": [
+      "looked",
+      "carried",
+      "called",
+      "relied"
+     ],
+     "answer": 3,
+     "explanation": "Relied on.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-30",
+     "topic": "Cloze Test",
+     "subtopic": "Verb",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill in blank (Z).\n\nDiscipline is often (X) with punishment, but in the armed forces it means something closer to trust. A soldier who keeps his rifle clean when no one is watching can be (Y) on when everyone is watching. Small habits, repeated daily, (Z) the character that holds under fire.",
+     "options": [
+      "build",
+      "break",
+      "hide",
+      "test"
+     ],
+     "answer": 0,
+     "explanation": "Habits build character.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "General Awareness",
+   "questions": [
+    {
+     "id": "GA-01",
+     "topic": "Defence",
+     "subtopic": "Navy aviation (Dec 2026)",
+     "difficulty": "medium",
+     "question": "Consider the following statements:\n1. India is acquiring 26 Rafale Marine fighters from France.\n2. INS Dega at Visakhapatnam has been chosen as the home base for these aircraft.\nWhich is/are correct?",
+     "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+     ],
+     "answer": 2,
+     "explanation": "Both correct: 22 single-seat + 4 twin-seat (deal April 2025); INS Dega announced by the Eastern Naval Command chief.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam).",
+     "confidence": 0.55,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-05-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-02",
+     "topic": "Defence",
+     "subtopic": "Organisations",
+     "difficulty": "medium",
+     "question": "Under the revised charter of the Department of Defence Research and Development (notified 30 November 2026), the department is now headed by the",
+     "options": [
+      "DRDO Chairman",
+      "Defence Secretary",
+      "Chief of Defence Staff",
+      "National Security Adviser"
+     ],
+     "answer": 1,
+     "explanation": "The decades-old practice of the DRDO Chairman also being Secretary DDR&D ended.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam).",
+     "confidence": 0.45,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-05-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-03",
+     "topic": "Science",
+     "subtopic": "Space (Dec 2026)",
+     "difficulty": "medium",
+     "question": "The satellite NVS-03, recently placed in its constellation, belongs to India's",
+     "options": [
+      "GAGAN augmentation system",
+      "Gaganyaan programme",
+      "NavIC regional navigation system",
+      "Aditya-L1 mission"
+     ],
+     "answer": 2,
+     "explanation": "NavIC PNT services are now operational.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam). Space asked every shift.",
+     "confidence": 0.5,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-05-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-04",
+     "topic": "Current Affairs",
+     "subtopic": "Conferences",
+     "difficulty": "medium",
+     "question": "The 61st All India Conference of DGsP/IGsP (December 2026) was held at",
+     "options": [
+      "Raipur",
+      "Bhubaneswar",
+      "Jaipur",
+      "Tirupati"
+     ],
+     "answer": 3,
+     "explanation": "Theme 'Atmanirbhar Bharat: Strength, Security and Justice'.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam).",
+     "confidence": 0.3,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-05-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-05",
+     "topic": "Defence",
+     "subtopic": "Indigenous platforms",
+     "difficulty": "medium",
+     "question": "HAL's UH-M, which made its maiden flight on 19 November 2026, is a",
+     "options": [
+      "utility helicopter for operations from naval warships",
+      "light combat aircraft",
+      "unmanned combat aerial vehicle",
+      "transport aircraft"
+     ],
+     "answer": 0,
+     "explanation": "Utility Helicopter-Maritime, 5.7 t, folding rotor blades.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam).",
+     "confidence": 0.4,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-05-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-06",
+     "topic": "Defence",
+     "subtopic": "BRO",
+     "difficulty": "medium",
+     "question": "Project Himank of the Border Roads Organisation, which marked its 42nd Raising Day on 4 December 2026, builds roads in",
+     "options": [
+      "Arunachal Pradesh",
+      "Ladakh",
+      "Sikkim",
+      "Uttarakhand"
+     ],
+     "answer": 1,
+     "explanation": "Raised 4 Dec 1985, HQ Leh; 'Mountain Tamers'.",
+     "why_predicted": "Latest-month defence news is asked in EdCIL papers (Jan 2026 news appeared in the 31 Jan exam).",
+     "confidence": 0.35,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-07-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-07",
+     "topic": "Defence",
+     "subtopic": "Service chiefs",
+     "difficulty": "medium",
+     "question": "Match List I (Post) with List II (Incumbent, December 2026):\nA. Chief of Defence Staff   1. Admiral Krishna Swaminathan\nB. Chief of the Army Staff   2. Air Chief Marshal Ashutosh Dixit\nC. Chief of the Naval Staff   3. General N S Raja Subramani\nD. Chief of the Air Staff   4. General Dhiraj Seth",
+     "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-3, B-4, C-1, D-2",
+      "A-1, B-4, C-3, D-2"
+     ],
+     "answer": 2,
+     "explanation": "All four chiefs changed in 2026.",
+     "why_predicted": "Service chiefs asked in every 2026 shift; distractors are earlier office-holders.",
+     "confidence": 0.7,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-04-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-08",
+     "topic": "Defence",
+     "subtopic": "IAF aircraft",
+     "difficulty": "medium",
+     "question": "The SEPECAT Jaguar is known in IAF service as",
+     "options": [
+      "Vajra",
+      "Baaz",
+      "Bahadur",
+      "Shamsher"
+     ],
+     "answer": 3,
+     "explanation": "Jaguar = Shamsher; Mirage 2000 = Vajra; MiG-29 = Baaz; MiG-27 = Bahadur.",
+     "why_predicted": "IAF aircraft names are a long-running defence GA theme.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-09",
+     "topic": "Defence",
+     "subtopic": "IAF history",
+     "difficulty": "medium",
+     "question": "Who was the first Indian Chief of the Air Staff?",
+     "options": [
+      "Air Marshal Subroto Mukerjee",
+      "Air Chief Marshal Arjan Singh",
+      "Air Marshal Aspy Engineer",
+      "Air Chief Marshal P C Lal"
+     ],
+     "answer": 0,
+     "explanation": "Subroto Mukerjee took over on 1 April 1954.",
+     "why_predicted": "IAF history asked in both 2026 papers (founding date, PVC).",
+     "confidence": 0.5,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-10",
+     "topic": "History",
+     "subtopic": "Modern India",
+     "difficulty": "medium",
+     "question": "Consider the following statements:\nStatement I: The Battle of Plassey (1757) was fought between Robert Clive and Siraj-ud-Daulah.\nStatement II: The Battle of Buxar was fought in 1764.",
+     "options": [
+      "Both Statement I and Statement II are correct",
+      "Only Statement I is correct",
+      "Only Statement II is correct",
+      "Neither Statement I nor Statement II is correct"
+     ],
+     "answer": 0,
+     "explanation": "Both correct.",
+     "why_predicted": "Statement-pair format dominates 2026 GA; battles asked 2019-20.",
+     "confidence": 0.5,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/",
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-11",
+     "topic": "History",
+     "subtopic": "Freedom struggle",
+     "difficulty": "medium",
+     "question": "The Ghadar Party was founded in 1913 at San Francisco by",
+     "options": [
+      "Rash Behari Bose",
+      "Lala Har Dayal",
+      "Bhagat Singh",
+      "Subhas Chandra Bose"
+     ],
+     "answer": 1,
+     "explanation": "Har Dayal with Sohan Singh Bhakna.",
+     "why_predicted": "Freedom-struggle personalities asked every year.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-12",
+     "topic": "Geography",
+     "subtopic": "Lakes",
+     "difficulty": "medium",
+     "question": "Match List I (Lake) with List II (State/UT):\nA. Wular   1. Rajasthan\nB. Loktak   2. Odisha\nC. Sambhar   3. Jammu and Kashmir\nD. Chilika   4. Manipur",
+     "options": [
+      "A-4, B-3, C-1, D-2",
+      "A-3, B-4, C-2, D-1",
+      "A-3, B-4, C-1, D-2",
+      "A-3, B-1, C-4, D-2"
+     ],
+     "answer": 2,
+     "explanation": "Standard facts.",
+     "why_predicted": "Match-list geography in 2026 papers.",
+     "confidence": 0.5,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-13",
+     "topic": "Geography",
+     "subtopic": "World",
+     "difficulty": "easy",
+     "question": "The Bering Strait separates",
+     "options": [
+      "Europe and Africa",
+      "Asia and Africa",
+      "Australia and Asia",
+      "Asia and North America"
+     ],
+     "answer": 3,
+     "explanation": "Russia–Alaska.",
+     "why_predicted": "Straits asked in 2026 papers.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-14",
+     "topic": "Polity",
+     "subtopic": "Fundamental Rights",
+     "difficulty": "medium",
+     "question": "Consider the following statements:\n1. Article 21 protects the right to life and personal liberty.\n2. Dr B R Ambedkar called Article 32 the 'heart and soul' of the Constitution.\nWhich is/are correct?",
+     "options": [
+      "1 only",
+      "2 only",
+      "Both 1 and 2",
+      "Neither 1 nor 2"
+     ],
+     "answer": 2,
+     "explanation": "Both correct.",
+     "why_predicted": "Polity statements every 2026 shift.",
+     "confidence": 0.55,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-15",
+     "topic": "Polity",
+     "subtopic": "Parliament",
+     "difficulty": "easy",
+     "question": "The minimum age to become a member of the Rajya Sabha is",
+     "options": [
+      "30 years",
+      "25 years",
+      "35 years",
+      "21 years"
+     ],
+     "answer": 0,
+     "explanation": "Article 84.",
+     "why_predicted": "Polity basics recur.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-16",
+     "topic": "Science",
+     "subtopic": "Physics",
+     "difficulty": "medium",
+     "question": "Assertion (A): An astronaut in an orbiting spacecraft feels weightless.\nReason (R): There is no gravity at the height of the orbit.",
+     "options": [
+      "Both A and R are true and R is the correct explanation of A",
+      "Both A and R are true but R is not the correct explanation of A",
+      "A is true but R is false",
+      "A is false but R is true"
+     ],
+     "answer": 2,
+     "explanation": "A true; R false: gravity is still about 90% of surface value; the craft and astronaut are in free fall together.",
+     "why_predicted": "A-R science items in 2026 papers.",
+     "confidence": 0.5,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-17",
+     "topic": "Science",
+     "subtopic": "Biology",
+     "difficulty": "easy",
+     "question": "Scurvy is caused by deficiency of",
+     "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin K"
+     ],
+     "answer": 1,
+     "explanation": "Ascorbic acid.",
+     "why_predicted": "Vitamins and deficiency diseases recur.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-18",
+     "topic": "Economy",
+     "subtopic": "Banking",
+     "difficulty": "medium",
+     "question": "Consider the following statements:\nStatement I: The repo rate is decided by the Monetary Policy Committee of the RBI.\nStatement II: An increase in the repo rate usually makes loans cheaper.",
+     "options": [
+      "Both Statement I and Statement II are correct",
+      "Only Statement I is correct",
+      "Only Statement II is correct",
+      "Neither Statement I nor Statement II is correct"
+     ],
+     "answer": 1,
+     "explanation": "Higher repo rate → costlier loans. Only I is correct.",
+     "why_predicted": "Economy statement item each shift.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-19",
+     "topic": "Sports",
+     "subtopic": "Trophies",
+     "difficulty": "easy",
+     "question": "The Santosh Trophy is associated with",
+     "options": [
+      "Hockey",
+      "Cricket",
+      "Football",
+      "Volleyball"
+     ],
+     "answer": 2,
+     "explanation": "National football championship.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template. Trophy-sport pairs every 2019-20 shift.",
+     "confidence": 0.5,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)",
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-20",
+     "topic": "Defence",
+     "subtopic": "Gallantry awards",
+     "difficulty": "easy",
+     "question": "Which is India's second-highest wartime gallantry award?",
+     "options": [
+      "Vir Chakra",
+      "Kirti Chakra",
+      "Shaurya Chakra",
+      "Maha Vir Chakra"
+     ],
+     "answer": 3,
+     "explanation": "PVC > MVC > VrC. Kirti and Shaurya are peacetime.",
+     "why_predicted": "Gallantry awards asked in both 2026 papers.",
+     "confidence": 0.55,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-21",
+     "topic": "Environment",
+     "subtopic": "Conventions",
+     "difficulty": "medium",
+     "question": "The Ramsar Convention on wetlands was signed in 1971 in",
+     "options": [
+      "Iran",
+      "Brazil",
+      "Japan",
+      "Switzerland"
+     ],
+     "answer": 0,
+     "explanation": "Ramsar is a city in Iran.",
+     "why_predicted": "India's Ramsar count (103) is in the news window.",
+     "confidence": 0.45,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-22",
+     "topic": "Art and Culture",
+     "subtopic": "Dances",
+     "difficulty": "medium",
+     "question": "Match List I (Dance) with List II (State):\nA. Kathakali   1. Andhra Pradesh\nB. Kuchipudi   2. Kerala\nC. Sattriya   3. Manipur\nD. Manipuri   4. Assam",
+     "options": [
+      "A-1, B-2, C-4, D-3",
+      "A-2, B-1, C-4, D-3",
+      "A-2, B-1, C-3, D-4",
+      "A-2, B-4, C-1, D-3"
+     ],
+     "answer": 1,
+     "explanation": "Standard.",
+     "why_predicted": "Culture match-list in 2026 format.",
+     "confidence": 0.4,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-23",
+     "topic": "Defence",
+     "subtopic": "Operations history",
+     "difficulty": "medium",
+     "question": "Operation Vijay of 1961 led to the",
+     "options": [
+      "relief of Siachen",
+      "capture of Tiger Hill",
+      "liberation of Goa, Daman and Diu",
+      "liberation of Bangladesh"
+     ],
+     "answer": 2,
+     "explanation": "December 1961; 'Operation Vijay' was also the Army's name for Kargil (1999).",
+     "why_predicted": "Operations history asked in 01/2026.",
+     "confidence": 0.5,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-24",
+     "topic": "Defence",
+     "subtopic": "Commemorations",
+     "difficulty": "easy",
+     "question": "Kargil Vijay Diwas is observed every year on",
+     "options": [
+      "16 December",
+      "15 January",
+      "8 October",
+      "26 July"
+     ],
+     "answer": 3,
+     "explanation": "16 Dec Vijay Diwas, 15 Jan Army Day, 8 Oct Air Force Day.",
+     "why_predicted": "Defence days asked repeatedly.",
+     "confidence": 0.55,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-25",
+     "topic": "Defence",
+     "subtopic": "IAF exercises",
+     "difficulty": "medium",
+     "question": "Exercise Red Flag, in which the IAF has participated, is hosted by",
+     "options": [
+      "the United States",
+      "Australia",
+      "France",
+      "Egypt"
+     ],
+     "answer": 0,
+     "explanation": "Red Flag (Alaska/Nellis) is a USAF exercise. Pitch Black = Australia, Garuda = France, Bright Star = Egypt.",
+     "why_predicted": "Exercise–country pairs every 2026 paper.",
+     "confidence": 0.5,
+     "sources": [
+      "Lucent's General Knowledge (user's my_resources)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Numerical Ability",
+   "questions": [
+    {
+     "id": "NUM-01",
+     "topic": "Number System",
+     "subtopic": "LCM application",
+     "difficulty": "medium",
+     "question": "Four bells toll at intervals of 6, 8, 12 and 18 seconds. They toll together at the start. How many times will they toll together in the next 30 minutes?",
+     "options": [
+      "24",
+      "25",
+      "26",
+      "30"
+     ],
+     "answer": 1,
+     "explanation": "LCM = 72 s; 1800/72 = 25.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Bells-LCM in both 02/2026 shifts.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-02",
+     "topic": "Heights and Distances",
+     "subtopic": "Shadow",
+     "difficulty": "medium",
+     "question": "The shadow of a tower is 40 m longer when the sun's elevation is 30° than when it is 60°. The height of the tower is",
+     "options": [
+      "40√3 m",
+      "20 m",
+      "20√3 m",
+      "40 m"
+     ],
+     "answer": 2,
+     "explanation": "h(√3 − 1/√3) = 40 → h = 20√3.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.65,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-03",
+     "topic": "Partnership",
+     "subtopic": "Joining later",
+     "difficulty": "medium",
+     "question": "A starts a business with ₹40,000. B joins after 5 months with ₹60,000. Out of a year-end profit of ₹30,000, B's share is",
+     "options": [
+      "₹16,000",
+      "₹15,000",
+      "₹18,000",
+      "₹14,000"
+     ],
+     "answer": 3,
+     "explanation": "480 : 420 = 8 : 7 → B gets 7/15 × 30,000.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-04",
+     "topic": "Number System",
+     "subtopic": "Divisibility by 11",
+     "difficulty": "medium",
+     "question": "Which digit in place of * makes 72*486 divisible by 11?",
+     "options": [
+      "8",
+      "3",
+      "5",
+      "6"
+     ],
+     "answer": 0,
+     "explanation": "(7 + * + 8) − (2 + 4 + 6) = * + 3 must be a multiple of 11 → * = 8.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-05",
+     "topic": "Average",
+     "subtopic": "Weighted average",
+     "difficulty": "easy",
+     "question": "The average age of 30 boys is 16 years and of 20 girls is 15 years. The average age of all 50 is",
+     "options": [
+      "15.5 years",
+      "15.6 years",
+      "15.4 years",
+      "15.8 years"
+     ],
+     "answer": 1,
+     "explanation": "(480 + 300)/50.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-06",
+     "topic": "Simple and Compound Interest",
+     "subtopic": "CI − SI",
+     "difficulty": "easy",
+     "question": "The difference between compound and simple interest on ₹15,000 for 2 years at 8% per annum is",
+     "options": [
+      "₹120",
+      "₹80",
+      "₹96",
+      "₹108"
+     ],
+     "answer": 2,
+     "explanation": "P(r/100)² = 15000 × 0.0064.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-07",
+     "topic": "Simplification",
+     "subtopic": "Indices",
+     "difficulty": "medium",
+     "question": "The value of 27^(2/3) × 16^(3/4) ÷ 81^(1/2) is",
+     "options": [
+      "6",
+      "12",
+      "9",
+      "8"
+     ],
+     "answer": 3,
+     "explanation": "9 × 8 ÷ 9.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-08",
+     "topic": "Probability",
+     "subtopic": "Dice",
+     "difficulty": "medium",
+     "question": "Two dice are thrown. The probability that the sum is 8 is",
+     "options": [
+      "5/36",
+      "1/6",
+      "1/9",
+      "7/36"
+     ],
+     "answer": 0,
+     "explanation": "(2,6),(3,5),(4,4),(5,3),(6,2).",
+     "why_predicted": "Probability in both 2026 papers.",
+     "confidence": 0.6,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-09",
+     "topic": "Algebra",
+     "subtopic": "Identities",
+     "difficulty": "easy",
+     "question": "If x + 1/x = 5, then x² + 1/x² equals",
+     "options": [
+      "25",
+      "23",
+      "27",
+      "21"
+     ],
+     "answer": 1,
+     "explanation": "25 − 2.",
+     "why_predicted": "Algebra in both 2026 papers.",
+     "confidence": 0.6,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-10",
+     "topic": "Time Speed and Distance",
+     "subtopic": "Trains crossing",
+     "difficulty": "medium",
+     "question": "Two trains 150 m and 200 m long run in opposite directions at 54 km/h and 72 km/h. The time they take to cross each other is",
+     "options": [
+      "12 seconds",
+      "14 seconds",
+      "10 seconds",
+      "8 seconds"
+     ],
+     "answer": 2,
+     "explanation": "350 m at 35 m/s.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template. Trains crossing in both 2020 shifts.",
+     "confidence": 0.65,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-11",
+     "topic": "Profit and Loss",
+     "subtopic": "Marked price",
+     "difficulty": "medium",
+     "question": "A shopkeeper marks goods 25% above cost and allows a 12% discount. His profit per cent is",
+     "options": [
+      "13%",
+      "12%",
+      "15%",
+      "10%"
+     ],
+     "answer": 3,
+     "explanation": "1.25 × 0.88 = 1.10.",
+     "why_predicted": "Profit and loss every shift.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-12",
+     "topic": "Time and Work",
+     "subtopic": "Left midway",
+     "difficulty": "medium",
+     "question": "A can do a job in 12 days and B in 18 days. They work together for 2 days, then A leaves. B finishes the rest in",
+     "options": [
+      "13 days",
+      "12 days",
+      "14 days",
+      "15 days"
+     ],
+     "answer": 0,
+     "explanation": "Done = 2 × 5/36 = 10/36; rest 26/36 × 18 = 13.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.65,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-13",
+     "topic": "Mixtures and Alligation",
+     "subtopic": "Adding water",
+     "difficulty": "easy",
+     "question": "40 litres of a mixture has milk and water in the ratio 5 : 3. How much water must be added to make the ratio 1 : 1?",
+     "options": [
+      "8 litres",
+      "10 litres",
+      "12 litres",
+      "5 litres"
+     ],
+     "answer": 1,
+     "explanation": "Milk 25, water 15 → add 10.",
+     "why_predicted": "Mixtures rising in 2026.",
+     "confidence": 0.6,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-14",
+     "topic": "Percentage",
+     "subtopic": "Comparison",
+     "difficulty": "easy",
+     "question": "A's salary is 25% more than B's. By what per cent is B's salary less than A's?",
+     "options": [
+      "25%",
+      "22.5%",
+      "20%",
+      "15%"
+     ],
+     "answer": 2,
+     "explanation": "25/125 = 20%.",
+     "why_predicted": "Percentage every shift.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-15",
+     "topic": "Simple and Compound Interest",
+     "subtopic": "Doubling",
+     "difficulty": "easy",
+     "question": "A sum triples itself in 10 years at simple interest. The rate of interest is",
+     "options": [
+      "30%",
+      "15%",
+      "25%",
+      "20%"
+     ],
+     "answer": 3,
+     "explanation": "Interest = 2P in 10 years.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.65,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-16",
+     "topic": "Mensuration",
+     "subtopic": "Cylinder",
+     "difficulty": "easy",
+     "question": "The volume of a cylinder of radius 14 cm and height 5 cm is (π = 22/7)",
+     "options": [
+      "3080 cm³",
+      "3060 cm³",
+      "1540 cm³",
+      "6160 cm³"
+     ],
+     "answer": 0,
+     "explanation": "22/7 × 196 × 5.",
+     "why_predicted": "Mensuration in 2026 papers.",
+     "confidence": 0.6,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-17",
+     "topic": "Average",
+     "subtopic": "Replacement",
+     "difficulty": "medium",
+     "question": "The average weight of 8 persons increases by 2.5 kg when a new person replaces one weighing 65 kg. The new person weighs",
+     "options": [
+      "80 kg",
+      "85 kg",
+      "75 kg",
+      "90 kg"
+     ],
+     "answer": 1,
+     "explanation": "65 + 8 × 2.5.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template. Replacement averages repeat across 2019-20.",
+     "confidence": 0.7,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-18",
+     "topic": "Number System",
+     "subtopic": "Unit digit",
+     "difficulty": "medium",
+     "question": "The unit digit of 3^65 is",
+     "options": [
+      "9",
+      "7",
+      "3",
+      "1"
+     ],
+     "answer": 2,
+     "explanation": "Cycle 3, 9, 7, 1; 65 = 4 × 16 + 1 → 3.",
+     "why_predicted": "Number system every shift.",
+     "confidence": 0.65,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "NUM-19",
+     "topic": "Time Speed and Distance",
+     "subtopic": "Boats and streams",
+     "difficulty": "easy",
+     "question": "A boat goes downstream at 18 km/h and upstream at 12 km/h. The speed of the stream is",
+     "options": [
+      "6 km/h",
+      "15 km/h",
+      "2 km/h",
+      "3 km/h"
+     ],
+     "answer": 3,
+     "explanation": "(18 − 12)/2.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.65,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-20",
+     "topic": "Ratio and Proportion",
+     "subtopic": "Compound ratio",
+     "difficulty": "easy",
+     "question": "If A : B = 2 : 3 and B : C = 4 : 5, then A : B : C is",
+     "options": [
+      "8 : 12 : 15",
+      "2 : 3 : 5",
+      "8 : 12 : 10",
+      "6 : 12 : 15"
+     ],
+     "answer": 0,
+     "explanation": "Make B = 12.",
+     "why_predicted": "Ratio every shift.",
+     "confidence": 0.65,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reasoning and Military Aptitude",
+   "questions": [
+    {
+     "id": "REA-01",
+     "topic": "Series",
+     "subtopic": "Letter series",
+     "difficulty": "easy",
+     "question": "Find the next term: B, E, I, N, ?",
+     "options": [
+      "S",
+      "T",
+      "U",
+      "R"
+     ],
+     "answer": 1,
+     "explanation": "Gaps +3, +4, +5, +6.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-02",
+     "topic": "Coding-Decoding",
+     "subtopic": "Word codes",
+     "difficulty": "medium",
+     "question": "In a code language 'jet flies high' is 'mo ra ki', 'high sky blue' is 'ki lu zo' and 'blue jet plane' is 'zo mo pa'. What is the code for 'flies'?",
+     "options": [
+      "mo",
+      "ki",
+      "ra",
+      "zo"
+     ],
+     "answer": 2,
+     "explanation": "high = ki, jet = mo, blue = zo → flies = ra.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-03",
+     "topic": "Coded Inequalities",
+     "subtopic": "Symbols",
+     "difficulty": "medium",
+     "question": "'P @ Q' means P ≥ Q, 'P $ Q' means P < Q and 'P * Q' means P = Q.\nStatements: A @ B, B * C, C $ D\nConclusions: I. A @ C   II. D @ B",
+     "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+     ],
+     "answer": 2,
+     "explanation": "A ≥ B = C < D: A ≥ C follows; D > C = B so D ≥ B follows. Both.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Coded inequality in both shifts.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-04",
+     "topic": "Blood Relations",
+     "subtopic": "Coded relations",
+     "difficulty": "medium",
+     "question": "'A − B' means A is the wife of B, 'A + B' means A is the father of B and 'A × B' means A is the son of B. If X − Y, Y + Z and Z × Y, how is Z related to X?",
+     "options": [
+      "Daughter",
+      "Nephew",
+      "Brother",
+      "Son"
+     ],
+     "answer": 3,
+     "explanation": "X is Y's wife; Z is Y's son → X's son.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-05",
+     "topic": "Classification",
+     "subtopic": "Military aptitude",
+     "difficulty": "easy",
+     "question": "Find the odd one out:",
+     "options": [
+      "INS Arihant",
+      "INS Vikrant",
+      "INS Vikramaditya",
+      "INS Viraat"
+     ],
+     "answer": 0,
+     "explanation": "Arihant is a nuclear submarine; the rest are aircraft carriers.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-06",
+     "topic": "Pattern Completion",
+     "subtopic": "Number grid",
+     "difficulty": "medium",
+     "question": "Find the missing number:\n6   8   100\n5   12   169\n8   15   ?",
+     "options": [
+      "225",
+      "289",
+      "256",
+      "324"
+     ],
+     "answer": 1,
+     "explanation": "a² + b².",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-07",
+     "topic": "Clock and Calendar",
+     "subtopic": "Hour hand",
+     "difficulty": "medium",
+     "question": "Through how many degrees does the hour hand of a clock turn from 3:00 to 7:30?",
+     "options": [
+      "120°",
+      "150°",
+      "135°",
+      "105°"
+     ],
+     "answer": 2,
+     "explanation": "4.5 h × 30°.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Hour-hand degrees in 02/2026.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-08",
+     "topic": "Cube and Dice",
+     "subtopic": "Letters and symbols",
+     "difficulty": "medium",
+     "question": "Two views of the same die: (top K, front @, right %) and (top K, front $, right @). Which symbol is opposite $?",
+     "options": [
+      "@",
+      "K",
+      "M",
+      "%"
+     ],
+     "answer": 3,
+     "explanation": "Round K the side faces run $ → @ → % → ?, so $ is opposite %.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Dice with letters and symbols in 02/2026.",
+     "confidence": 0.65,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-09",
+     "topic": "Analogy",
+     "subtopic": "Group names",
+     "difficulty": "easy",
+     "question": "Aircraft : Squadron :: Ship : ?",
+     "options": [
+      "Fleet",
+      "Crew",
+      "Harbour",
+      "Navy"
+     ],
+     "answer": 0,
+     "explanation": "Unit : group.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-10",
+     "topic": "Coding-Decoding",
+     "subtopic": "Number codes",
+     "difficulty": "easy",
+     "question": "If AIR = 28 (sum of letter positions), then JET = ?",
+     "options": [
+      "34",
+      "35",
+      "36",
+      "33"
+     ],
+     "answer": 1,
+     "explanation": "10 + 5 + 20.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-11",
+     "topic": "Series",
+     "subtopic": "Letter triads",
+     "difficulty": "easy",
+     "question": "Three of the following are alike. Find the odd one.",
+     "options": [
+      "BDG",
+      "FHK",
+      "SUW",
+      "MOR"
+     ],
+     "answer": 2,
+     "explanation": "Others step +2, +3.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-12",
+     "topic": "Direction Sense",
+     "subtopic": "Distance with √",
+     "difficulty": "medium",
+     "question": "Ravi walks 3 km East, 4 km North and then 3 km East. How far is he from the start and in which direction?",
+     "options": [
+      "10 km, North-East",
+      "5 km, North-East",
+      "2√13 km, North-West",
+      "2√13 km, North-East"
+     ],
+     "answer": 3,
+     "explanation": "(6, 4) → √52.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-13",
+     "topic": "Mathematical Operations",
+     "subtopic": "Number pattern",
+     "difficulty": "hard",
+     "question": "If 5 ⊕ 3 = 2815 and 6 ⊕ 2 = 4812, then 7 ⊕ 4 = ?",
+     "options": [
+      "31128",
+      "31121",
+      "11328",
+      "28311"
+     ],
+     "answer": 0,
+     "explanation": "(a − b)(a + b)(a × b) written together: 3, 11, 28.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.65,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-14",
+     "topic": "Classification",
+     "subtopic": "Jumbled words",
+     "difficulty": "medium",
+     "question": "Three of the jumbled words are rivers. Which one is not?",
+     "options": [
+      "AGNGA",
+      "ILLARAVA",
+      "AMUNAY",
+      "IREVAK"
+     ],
+     "answer": 1,
+     "explanation": "ARAVALLI is a range; GANGA, YAMUNA, KAVERI are rivers.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-15",
+     "topic": "Direction Sense",
+     "subtopic": "Turning by angles",
+     "difficulty": "medium",
+     "question": "A man facing North turns 90° clockwise, then 135° anticlockwise, then 180°. Which direction is he facing now?",
+     "options": [
+      "North-West",
+      "South-West",
+      "South-East",
+      "East"
+     ],
+     "answer": 2,
+     "explanation": "0 + 90 − 135 + 180 = 135° → South-East.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-16",
+     "topic": "Series",
+     "subtopic": "Number series",
+     "difficulty": "easy",
+     "question": "Find the next term: 1, 3, 7, 15, 31, ?",
+     "options": [
+      "62",
+      "47",
+      "61",
+      "63"
+     ],
+     "answer": 3,
+     "explanation": "×2 + 1.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-17",
+     "topic": "Venn Diagram",
+     "subtopic": "Counting",
+     "difficulty": "easy",
+     "question": "Of 60 cadets, 40 can swim, 28 can ride and 7 can do neither. How many can do both?",
+     "options": [
+      "15",
+      "13",
+      "17",
+      "21"
+     ],
+     "answer": 0,
+     "explanation": "60 − 7 = 53 = 40 + 28 − both.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-18",
+     "topic": "Mathematical Operations",
+     "subtopic": "Sign interchange",
+     "difficulty": "medium",
+     "question": "Which two signs should be interchanged to make the equation correct?\n16 − 4 × 3 + 12 ÷ 6 = 26",
+     "options": [
+      "+ and ×",
+      "+ and −",
+      "− and ÷",
+      "× and ÷"
+     ],
+     "answer": 1,
+     "explanation": "16 + 4 × 3 − 12 ÷ 6 = 16 + 12 − 2 = 26.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-19",
+     "topic": "Cube and Dice",
+     "subtopic": "Painted cube",
+     "difficulty": "medium",
+     "question": "A painted cube is cut into 125 equal small cubes. How many small cubes have exactly two faces painted?",
+     "options": [
+      "24",
+      "48",
+      "36",
+      "54"
+     ],
+     "answer": 2,
+     "explanation": "12 edges × (5 − 2).",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-20",
+     "topic": "Venn Diagram",
+     "subtopic": "Classification of sets",
+     "difficulty": "medium",
+     "question": "Which diagram best represents Women, Mothers and Doctors?",
+     "options": [
+      "Three separate circles",
+      "Three concentric circles",
+      "Two separate circles inside a third",
+      "One circle inside another, with a third circle overlapping both"
+     ],
+     "answer": 3,
+     "explanation": "All mothers are women; some doctors are women and some are mothers.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/",
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-21",
+     "topic": "Analogy",
+     "subtopic": "Letter analogy",
+     "difficulty": "easy",
+     "question": "FLY : GMZ :: CAR : ?",
+     "options": [
+      "DBS",
+      "DBT",
+      "BZQ",
+      "DCS"
+     ],
+     "answer": 0,
+     "explanation": "Each letter +1.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-22",
+     "topic": "Blood Relations",
+     "subtopic": "Photograph",
+     "difficulty": "medium",
+     "question": "Pointing to a girl in a photograph, Arjun says, 'Her mother is the only daughter of my mother.' How is Arjun related to the girl?",
+     "options": [
+      "Father",
+      "Maternal uncle",
+      "Brother",
+      "Grandfather"
+     ],
+     "answer": 1,
+     "explanation": "Her mother is Arjun's sister.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-23",
+     "topic": "Clock and Calendar",
+     "subtopic": "Day of the week",
+     "difficulty": "medium",
+     "question": "What day of the week will 26 January 2027 (Republic Day) be?",
+     "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Sunday"
+     ],
+     "answer": 2,
+     "explanation": "Odd-day method.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Calendar day in 02/2026.",
+     "confidence": 0.7,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "REA-24",
+     "topic": "Statement and Conclusions",
+     "subtopic": "Conclusion",
+     "difficulty": "medium",
+     "question": "Statement: All fighter pilots must clear a medical examination every year.\nConclusions: I. Medical fitness is essential for fighter pilots.  II. Fighter pilots fall ill every year.",
+     "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+     ],
+     "answer": 0,
+     "explanation": "Only I follows.",
+     "why_predicted": "Asked in AFCAT 2019-2020 shifts too (Arihant solved papers): long-running template.",
+     "confidence": 0.6,
+     "sources": [
+      "Arihant AFCAT solved papers 2019-I/II, 2020-I/II (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-25",
+     "topic": "Ranking and Order",
+     "subtopic": "Position from the other end",
+     "difficulty": "easy",
+     "question": "In a row of 40 cadets, Anita is 14th from the left. What is her position from the right?",
+     "options": [
+      "26th",
+      "28th",
+      "25th",
+      "27th"
+     ],
+     "answer": 3,
+     "explanation": "40 − 14 + 1.",
+     "why_predicted": "Real AFCAT 02/2026 template (both shifts); EdCIL reuses its template bank. Anita-in-a-row ranking in 02/2026.",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    }
+   ]
+  }
+ ]
+}
