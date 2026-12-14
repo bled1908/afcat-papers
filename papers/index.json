@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026-12-14",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-14T17:09:40+00:00",
+    "summary": "14 Dec paper (today): EdCIL 30/25/20/25 template. New: the National Military Drone Technology Hub at IIT Kanpur (₹500 crore), an overhauled AN-32 handed over at 1 BRD Kanpur, and India–Canada nuclear ties (NSA-level group, Cameco uranium 2027–35, 100 GW by 2047). AK-203 'SHER', Sindarov's title and the 1971-war items stay in the core ahead of Vijay Diwas.",
+    "questions": 100,
+    "avg_confidence": 0.649
+  },
+  {
+    "id": "2026-12-13",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-14T17:06:33+00:00",
+    "summary": "13 Dec paper: EdCIL 30/25/20/25 template. New: the AFA Combined Graduation Parade of No. 218 Course (252 cadets incl. 53 women; Sri Lanka Air Force chief as Reviewing Officer) and 'SHER', the first fully indigenous AK-203 (IRRPL, Korwa, Amethi). Vijay Diwas items (Instrument of Surrender) and service chiefs stay in the core.",
+    "questions": 100,
+    "avg_confidence": 0.655
+  },
+  {
+    "id": "2026-12-12",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-14T17:09:39+00:00",
+    "summary": "12 Dec paper: EdCIL 30/25/20/25 template. New: the Army's INNO-YODDHA 2026-27 (reviewed by COAS Gen Dhiraj Seth), the Shaurya RP 1.0 unmanned boat, the 5th India–Kenya JDCC and India–Malaysia staff talks after Harimau Shakti. With Vijay Diwas on 16 Dec, 1971-war and gallantry items (Longewala, first PVC) are added; Sindarov kept in the sports core.",
+    "questions": 100,
+    "avg_confidence": 0.652
+  },
+  {
+    "id": "2026-12-11",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-14T17:00:24+00:00",
+    "summary": "11 Dec paper: EdCIL 30/25/20/25 template. New: Javokhir Sindarov dethroned D Gukesh (7.5–5.5, Geneva) to become the 19th world chess champion; DRDO's scramjet-powered hypersonic cruise missile programme; IAF's Make-II 1,000 kg bomb order; India–Czech joint statement backing India's UNSC bid. Static GK rotated to IAF commands, UNSC structure and Operation Sindoor.",
+    "questions": 100,
+    "avg_confidence": 0.655
+  },
+  {
     "id": "2026-12-10",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-12-10T17:31:42+00:00",
