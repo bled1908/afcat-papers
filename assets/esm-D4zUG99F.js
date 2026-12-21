@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DYcoTShP.js","./index-BhDTilBe.js","./index-JjY6hbgQ.css"])))=>i.map(i=>d[i]);
+import{r as e,t}from"./index-BhDTilBe.js";var n=e(`App`,{web:()=>t(()=>import(`./web-DYcoTShP.js`).then(e=>new e.AppWeb),__vite__mapDeps([0,1,2]),import.meta.url)});export{n as App};
