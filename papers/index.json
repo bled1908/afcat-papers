@@ -1,5 +1,61 @@
 [
   {
+    "id": "2026-12-21",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:51+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 8 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: HTT-40 'Ankur', Egypt's defence minister's visit, Bihar's defence park, DRDO-GSI and the Quadrangular Security Grid.",
+    "questions": 100,
+    "avg_confidence": 0.609
+  },
+  {
+    "id": "2026-12-20",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:51+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 7 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: a revision of the week's defence news (Zorawar, LUH, Canada pacts, Tejas Mk1A, Samudra Prachet).",
+    "questions": 100,
+    "avg_confidence": 0.604
+  },
+  {
+    "id": "2026-12-19",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:51+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 8 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: the India-US submarine rescue MoA, India Optel's upgrade, NCC Jharkhand and 25 more Tejas Mk1A.",
+    "questions": 100,
+    "avg_confidence": 0.61
+  },
+  {
+    "id": "2026-12-18",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:50+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 7 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: ICG 'Samudra Prachet', INS Amini and the PRATHAM military AI model.",
+    "questions": 100,
+    "avg_confidence": 0.607
+  },
+  {
+    "id": "2026-12-17",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:50+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 8 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: DSC A22, NGOPV 'Sarvatra', the Zorawar airlift to Leh and BRO's Himalayan conclave.",
+    "questions": 100,
+    "avg_confidence": 0.61
+  },
+  {
+    "id": "2026-12-16",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:50+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 7 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: Vijay Diwas (55th), the C-130J production offer and HAL's LUH high-altitude trials.",
+    "questions": 100,
+    "avg_confidence": 0.609
+  },
+  {
+    "id": "2026-12-15",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-21T05:59:50+00:00",
+    "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 8 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: India-Canada security pacts, Vayu Vidwata 2026 and the new NDC Commandant.",
+    "questions": 100,
+    "avg_confidence": 0.608
+  },
+  {
     "id": "2026-12-14",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-12-14T17:09:40+00:00",

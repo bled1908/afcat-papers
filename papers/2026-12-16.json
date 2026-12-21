@@ -1,0 +1,2076 @@
+{
+ "id": "2026-12-16",
+ "exam": "AFCAT 01/2027",
+ "generated_at": "2026-12-21T05:59:50+00:00",
+ "summary": "Catch-up paper (generated 21 Dec). Built on 20 past papers incl. the 10 newly added 2021-2025 solved papers. New: 7 real picture questions in Reasoning (Venn, mirror/water image, embedded, figure series, paper folding, dice). GA news: Vijay Diwas (55th), the C-130J production offer and HAL's LUH high-altitude trials.",
+ "sections": [
+  {
+   "name": "Verbal Ability in English",
+   "questions": [
+    {
+     "id": "ENG-01",
+     "topic": "Error Detection",
+     "subtopic": "Spot the error",
+     "difficulty": "medium",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) No sooner had the siren sounded / (B) when the pilots / (C) ran to their aircraft.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 1,
+     "explanation": "'No sooner ... than'.",
+     "why_predicted": "Error spotting: 2-5 per shift in every 2021-2025 paper. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-02",
+     "topic": "Error Detection",
+     "subtopic": "Spot the error",
+     "difficulty": "medium",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) The luggages / (B) of the passengers / (C) were checked carefully.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 0,
+     "explanation": "'Luggage' is uncountable: The luggage ... was checked.",
+     "why_predicted": "Error spotting: 2-5 per shift in every 2021-2025 paper. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-03",
+     "topic": "Error Detection",
+     "subtopic": "Spot the error",
+     "difficulty": "medium",
+     "question": "Read the sentence to find out whether there is any grammatical error in it.\n\n(A) She prefers tea / (B) than coffee / (C) in the morning.",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "No error (D)"
+     ],
+     "answer": 1,
+     "explanation": "'Prefer ... to'.",
+     "why_predicted": "Error spotting: 2-5 per shift in every 2021-2025 paper. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-04",
+     "topic": "Synonyms",
+     "subtopic": "Synonym",
+     "difficulty": "medium",
+     "question": "Choose the word most similar in meaning to the given word.\n\nCANDID",
+     "options": [
+      "Secretive",
+      "Rude",
+      "Frank",
+      "Shy"
+     ],
+     "answer": 2,
+     "explanation": "Candid = frank.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift, 8 in 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-05",
+     "topic": "Synonyms",
+     "subtopic": "Synonym",
+     "difficulty": "medium",
+     "question": "Choose the word most similar in meaning to the given word.\n\nDILIGENT",
+     "options": [
+      "Idle",
+      "Careless",
+      "Clumsy",
+      "Hardworking"
+     ],
+     "answer": 3,
+     "explanation": "Diligent = hardworking.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift, 8 in 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-06",
+     "topic": "Synonyms",
+     "subtopic": "Synonym",
+     "difficulty": "medium",
+     "question": "Choose the word most similar in meaning to the given word.\n\nOBSOLETE",
+     "options": [
+      "Modern",
+      "Useful",
+      "Outdated",
+      "Rare"
+     ],
+     "answer": 2,
+     "explanation": "Obsolete = outdated.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift, 8 in 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-07",
+     "topic": "Antonyms",
+     "subtopic": "Antonym",
+     "difficulty": "medium",
+     "question": "Choose the word most opposite in meaning to the given word.\n\nTRANSPARENT",
+     "options": [
+      "Clear",
+      "Visible",
+      "Bright",
+      "Opaque"
+     ],
+     "answer": 3,
+     "explanation": "Opposite of transparent is opaque.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-08",
+     "topic": "Antonyms",
+     "subtopic": "Antonym",
+     "difficulty": "medium",
+     "question": "Choose the word most opposite in meaning to the given word.\n\nASCEND",
+     "options": [
+      "Descend",
+      "Climb",
+      "Rise",
+      "Soar"
+     ],
+     "answer": 0,
+     "explanation": "Opposite of ascend is descend.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-09",
+     "topic": "Antonyms",
+     "subtopic": "Antonym",
+     "difficulty": "medium",
+     "question": "Choose the word most opposite in meaning to the given word.\n\nTEMPORARY",
+     "options": [
+      "Brief",
+      "Permanent",
+      "Passing",
+      "Short"
+     ],
+     "answer": 1,
+     "explanation": "Opposite of temporary is permanent.",
+     "why_predicted": "Synonyms/antonyms: 5-8 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-10",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Idiom meaning",
+     "difficulty": "easy",
+     "question": "Choose the option that best expresses the meaning of the idiom.\n\nTo call it a day",
+     "options": [
+      "To name a holiday",
+      "To wake up early",
+      "To stop working for the day",
+      "To start a task"
+     ],
+     "answer": 2,
+     "explanation": "'To call it a day' means to stop working for the day.",
+     "why_predicted": "Idioms: 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-11",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Idiom meaning",
+     "difficulty": "easy",
+     "question": "Choose the option that best expresses the meaning of the idiom.\n\nOnce in a blue moon",
+     "options": [
+      "Every night",
+      "Every month",
+      "Never",
+      "Very rarely"
+     ],
+     "answer": 3,
+     "explanation": "'Once in a blue moon' means very rarely.",
+     "why_predicted": "Idioms: 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-12",
+     "topic": "Idioms and Phrases",
+     "subtopic": "Idiom meaning",
+     "difficulty": "easy",
+     "question": "Choose the option that best expresses the meaning of the idiom.\n\nTo break the ice",
+     "options": [
+      "To start a conversation in an awkward situation",
+      "To cause a quarrel",
+      "To melt ice",
+      "To cross a frozen river"
+     ],
+     "answer": 0,
+     "explanation": "'To break the ice' means to start a conversation in an awkward situation.",
+     "why_predicted": "Idioms: 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-13",
+     "topic": "One Word Substitution",
+     "subtopic": "One word",
+     "difficulty": "easy",
+     "question": "Choose the one word that can replace the group of words.\n\nOne who does not believe in the existence of God",
+     "options": [
+      "Theist",
+      "Atheist",
+      "Agnostic",
+      "Pagan"
+     ],
+     "answer": 1,
+     "explanation": "Atheist.",
+     "why_predicted": "One-word substitution appears in every shift since 2024-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-14",
+     "topic": "One Word Substitution",
+     "subtopic": "One word",
+     "difficulty": "easy",
+     "question": "Choose the one word that can replace the group of words.\n\nA speech made without preparation",
+     "options": [
+      "Rehearsed",
+      "Monologue",
+      "Extempore",
+      "Lecture"
+     ],
+     "answer": 2,
+     "explanation": "Extempore.",
+     "why_predicted": "One-word substitution appears in every shift since 2024-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-15",
+     "topic": "One Word Substitution",
+     "subtopic": "One word",
+     "difficulty": "easy",
+     "question": "Choose the one word that can replace the group of words.\n\nThat which cannot be seen",
+     "options": [
+      "Illegible",
+      "Inaudible",
+      "Invincible",
+      "Invisible"
+     ],
+     "answer": 3,
+     "explanation": "Invisible.",
+     "why_predicted": "One-word substitution appears in every shift since 2024-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-16",
+     "topic": "Sentence Completion",
+     "subtopic": "Fill in the blank",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the most appropriate option.\n\nThe mission was ______ because of bad weather.",
+     "options": [
+      "called off",
+      "called on",
+      "called in",
+      "called up"
+     ],
+     "answer": 0,
+     "explanation": "Correct: 'called off'.",
+     "why_predicted": "Fill in the blanks: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-17",
+     "topic": "Sentence Completion",
+     "subtopic": "Fill in the blank",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the most appropriate option.\n\nHe apologised ______ his mistake.",
+     "options": [
+      "of",
+      "for",
+      "on",
+      "to"
+     ],
+     "answer": 1,
+     "explanation": "Correct: 'for'.",
+     "why_predicted": "Fill in the blanks: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-18",
+     "topic": "Sentence Completion",
+     "subtopic": "Fill in the blank",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the most appropriate option.\n\nThe officer ______ the parade every morning.",
+     "options": [
+      "inspect",
+      "inspecting",
+      "inspects",
+      "have inspected"
+     ],
+     "answer": 2,
+     "explanation": "Correct: 'inspects'.",
+     "why_predicted": "Fill in the blanks: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-19",
+     "topic": "Sentence Completion",
+     "subtopic": "Fill in the blank",
+     "difficulty": "easy",
+     "question": "Fill in the blank with the most appropriate option.\n\nI would rather walk ______ wait for the bus.",
+     "options": [
+      "then",
+      "to",
+      "and",
+      "than"
+     ],
+     "answer": 3,
+     "explanation": "Correct: 'than'.",
+     "why_predicted": "Fill in the blanks: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-20",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "Parts of a sentence",
+     "difficulty": "medium",
+     "question": "Arrange the parts to form a meaningful sentence.\n\nThe villagers ...\nP: for the soldiers\nQ: prepared food\nR: who had rescued them\nS: from the flood",
+     "options": [
+      "QPRS",
+      "RPSQ",
+      "RSQP",
+      "SPRQ"
+     ],
+     "answer": 0,
+     "explanation": "The villagers prepared food for the soldiers who had rescued them from the flood.",
+     "why_predicted": "Sentence rearrangement: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-21",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "Parts of a sentence",
+     "difficulty": "medium",
+     "question": "Arrange the parts to form a meaningful sentence.\n\nGood health ...\nP: regular exercise\nQ: depends on\nR: and a balanced diet\nS: as well as sleep",
+     "options": [
+      "PQSR",
+      "QPRS",
+      "PRSQ",
+      "RPQS"
+     ],
+     "answer": 1,
+     "explanation": "Good health depends on regular exercise and a balanced diet as well as sleep.",
+     "why_predicted": "Sentence rearrangement: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-22",
+     "topic": "Sentence Rearrangement",
+     "subtopic": "Parts of a sentence",
+     "difficulty": "medium",
+     "question": "Arrange the parts to form a meaningful sentence.\n\nThe museum ...\nP: displays aircraft\nQ: that served\nR: in the Indian Air Force\nS: for many decades",
+     "options": [
+      "QPSR",
+      "QSPR",
+      "PQRS",
+      "SQRP"
+     ],
+     "answer": 2,
+     "explanation": "The museum displays aircraft that served in the Indian Air Force for many decades.",
+     "why_predicted": "Sentence rearrangement: 2-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-23",
+     "topic": "Verbal Analogy",
+     "subtopic": "Word pair",
+     "difficulty": "easy",
+     "question": "Complete the analogy.\n\nDoctor : Hospital :: Teacher : ?",
+     "options": [
+      "Book",
+      "Student",
+      "Chalk",
+      "School"
+     ],
+     "answer": 3,
+     "explanation": "Same relation: School.",
+     "why_predicted": "Verbal analogy in 2025-II English. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-24",
+     "topic": "Sentence Transformation",
+     "subtopic": "Sentence improvement",
+     "difficulty": "medium",
+     "question": "Choose the best improvement for the sentence. Choose 'No improvement' if it is correct.\n\nShe is one of the best pilot in the squadron.",
+     "options": [
+      "best pilots",
+      "better pilot",
+      "most best pilot",
+      "No improvement"
+     ],
+     "answer": 0,
+     "explanation": "'one of the' + plural.",
+     "why_predicted": "Sentence improvement items appear in the 2021-2024 papers. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-25",
+     "topic": "Reading Comprehension",
+     "subtopic": "Passage",
+     "difficulty": "medium",
+     "question": "Read the passage and answer the question.\n\nThe Siachen Glacier is often called the highest battlefield in the world. Soldiers posted there face temperatures far below freezing, thin air and sudden avalanches. More lives have been lost to the weather than to enemy fire. Helicopters of the Indian Air Force are the lifeline of these posts, carrying food, fuel and the sick or wounded.\n\nAccording to the passage, most lives at Siachen have been lost to",
+     "options": [
+      "enemy fire",
+      "the weather",
+      "helicopter crashes",
+      "lack of food"
+     ],
+     "answer": 1,
+     "explanation": "Third sentence.",
+     "why_predicted": "One RC passage with 3-5 questions in every shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.9,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-26",
+     "topic": "Reading Comprehension",
+     "subtopic": "Passage",
+     "difficulty": "medium",
+     "question": "Read the passage and answer the question.\n\nThe Siachen Glacier is often called the highest battlefield in the world. Soldiers posted there face temperatures far below freezing, thin air and sudden avalanches. More lives have been lost to the weather than to enemy fire. Helicopters of the Indian Air Force are the lifeline of these posts, carrying food, fuel and the sick or wounded.\n\nWhat role do IAF helicopters play at Siachen?",
+     "options": [
+      "They fight enemy aircraft",
+      "They clear avalanches",
+      "They supply the posts and evacuate casualties",
+      "They train soldiers"
+     ],
+     "answer": 2,
+     "explanation": "Last sentence.",
+     "why_predicted": "One RC passage with 3-5 questions in every shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.9,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-27",
+     "topic": "Reading Comprehension",
+     "subtopic": "Passage",
+     "difficulty": "medium",
+     "question": "Read the passage and answer the question.\n\nThe Siachen Glacier is often called the highest battlefield in the world. Soldiers posted there face temperatures far below freezing, thin air and sudden avalanches. More lives have been lost to the weather than to enemy fire. Helicopters of the Indian Air Force are the lifeline of these posts, carrying food, fuel and the sick or wounded.\n\nThe word 'lifeline' in the passage means",
+     "options": [
+      "a rope used in climbing",
+      "a medical device",
+      "a long journey",
+      "something essential for survival"
+     ],
+     "answer": 3,
+     "explanation": "Figurative use.",
+     "why_predicted": "One RC passage with 3-5 questions in every shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.9,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-28",
+     "topic": "Cloze Test",
+     "subtopic": "Blank",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill blank (1).\n\nThe aircraft took off (1) a strong crosswind. The pilot kept it steady and climbed (2) the clouds, where the air was (3).",
+     "options": [
+      "despite",
+      "because",
+      "although",
+      "unless"
+     ],
+     "answer": 0,
+     "explanation": "Blank (1): despite.",
+     "why_predicted": "Cloze test: 2-3 blanks in most shifts. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-29",
+     "topic": "Cloze Test",
+     "subtopic": "Blank",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill blank (2).\n\nThe aircraft took off (1) a strong crosswind. The pilot kept it steady and climbed (2) the clouds, where the air was (3).",
+     "options": [
+      "under",
+      "above",
+      "into",
+      "beside"
+     ],
+     "answer": 1,
+     "explanation": "Blank (2): above.",
+     "why_predicted": "Cloze test: 2-3 blanks in most shifts. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    },
+    {
+     "id": "ENG-30",
+     "topic": "Cloze Test",
+     "subtopic": "Blank",
+     "difficulty": "medium",
+     "question": "Select the most appropriate option to fill blank (3).\n\nThe aircraft took off (1) a strong crosswind. The pilot kept it steady and climbed (2) the clouds, where the air was (3).",
+     "options": [
+      "rough",
+      "heavy",
+      "calm",
+      "angry"
+     ],
+     "answer": 2,
+     "explanation": "Blank (3): calm.",
+     "why_predicted": "Cloze test: 2-3 blanks in most shifts. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.8,
+     "sources": [
+      "https://testbook.com/news/afcat-2-question-paper-2026-exam-analysis/"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "General Awareness",
+   "questions": [
+    {
+     "id": "GA-01",
+     "topic": "Current Affairs",
+     "subtopic": "Dec 2026 news",
+     "difficulty": "medium",
+     "question": "Admiral Saito Akira, who visited India on 13-17 December 2026, heads the",
+     "options": [
+      "Japan Air Self-Defence Force",
+      "Japan Coast Guard",
+      "Japan Ground Self-Defence Force",
+      "Japan Maritime Self-Defence Force"
+     ],
+     "answer": 3,
+     "explanation": "He met the Chief of the Naval Staff.",
+     "why_predicted": "Recent defence news: EdCIL asked news up to the exam month in 2026 papers; defence items 4-6 per shift.",
+     "confidence": 0.4,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-15-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-02",
+     "topic": "Defence",
+     "subtopic": "Dec 2026 news",
+     "difficulty": "medium",
+     "question": "Vijay Diwas, observed on 16 December, marks the surrender of Pakistani forces in Dhaka in 1971. The surrender was accepted by",
+     "options": [
+      "Lt Gen Jagjit Singh Aurora",
+      "Gen Sam Manekshaw",
+      "Lt Gen J F R Jacob",
+      "Air Chief Marshal P C Lal"
+     ],
+     "answer": 0,
+     "explanation": "Lt Gen A A K Niazi signed the Instrument of Surrender.",
+     "why_predicted": "Recent defence news: EdCIL asked news up to the exam month in 2026 papers; defence items 4-6 per shift.",
+     "confidence": 0.7,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-16-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-03",
+     "topic": "Defence",
+     "subtopic": "Dec 2026 news",
+     "difficulty": "medium",
+     "question": "Lockheed Martin has proposed an Indian production hub for which aircraft, linked to an IAF need for about 60 transports?",
+     "options": [
+      "C-17 Globemaster III",
+      "C-130J Super Hercules",
+      "P-8I Poseidon",
+      "F-21"
+     ],
+     "answer": 1,
+     "explanation": "Rival bid: Embraer KC-390.",
+     "why_predicted": "Recent defence news: EdCIL asked news up to the exam month in 2026 papers; defence items 4-6 per shift.",
+     "confidence": 0.55,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-16-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-04",
+     "topic": "Current Affairs",
+     "subtopic": "Dec 2026 news",
+     "difficulty": "medium",
+     "question": "HAL's Light Utility Helicopter, which completed high-altitude trials near Leh in December 2026, is meant to replace the",
+     "options": [
+      "Mi-17 and Mi-8",
+      "Dhruv and Rudra",
+      "Cheetah and Chetak",
+      "Chinook and Apache"
+     ],
+     "answer": 2,
+     "explanation": "3-tonne, single-engine helicopter.",
+     "why_predicted": "Recent defence news: EdCIL asked news up to the exam month in 2026 papers; defence items 4-6 per shift.",
+     "confidence": 0.55,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-16-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-05",
+     "topic": "Current Affairs",
+     "subtopic": "Dec 2026 news",
+     "difficulty": "medium",
+     "question": "In December 2026 Rajnath Singh released an album of 20 military martial tunes based on",
+     "options": [
+      "Western symphonies",
+      "folk songs of the North-East",
+      "regimental bugle calls of 1857",
+      "Indian classical ragas"
+     ],
+     "answer": 3,
+     "explanation": "Released at the Manekshaw Centre.",
+     "why_predicted": "Recent defence news: EdCIL asked news up to the exam month in 2026 papers; defence items 4-6 per shift.",
+     "confidence": 0.35,
+     "sources": [
+      "https://ssbcrackexams.com/defence-current-affairs-16-december-2026/"
+     ]
+    },
+    {
+     "id": "GA-06",
+     "topic": "Defence",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The headquarters of the IAF's Training Command is at",
+     "options": [
+      "Bengaluru",
+      "Hyderabad",
+      "Nagpur",
+      "Prayagraj"
+     ],
+     "answer": 0,
+     "explanation": "Training Command: Bengaluru.",
+     "why_predicted": "Defence was 4-6 questions per shift in 2024-25 and rising. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-07",
+     "topic": "Defence",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The Air Force Academy, which trains IAF officers, is located at",
+     "options": [
+      "Khadakwasla",
+      "Dundigal",
+      "Dehradun",
+      "Bidar"
+     ],
+     "answer": 1,
+     "explanation": "Dundigal near Hyderabad.",
+     "why_predicted": "Defence was 4-6 questions per shift in 2024-25 and rising. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-08",
+     "topic": "Defence",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The IAF aerobatic team Surya Kiran currently flies which aircraft?",
+     "options": [
+      "Kiran Mk II",
+      "Tejas",
+      "Hawk Mk132",
+      "Pilatus PC-7"
+     ],
+     "answer": 2,
+     "explanation": "Re-formed on Hawks in 2017.",
+     "why_predicted": "Defence was 4-6 questions per shift in 2024-25 and rising. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-09",
+     "topic": "Defence",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Sarang, the IAF helicopter display team, flies the",
+     "options": [
+      "Mi-17",
+      "Chetak",
+      "Apache",
+      "ALH Dhruv"
+     ],
+     "answer": 3,
+     "explanation": "Advanced Light Helicopter.",
+     "why_predicted": "Defence was 4-6 questions per shift in 2024-25 and rising. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-10",
+     "topic": "History",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The Jallianwala Bagh massacre took place in",
+     "options": [
+      "1919",
+      "1905",
+      "1922",
+      "1931"
+     ],
+     "answer": 0,
+     "explanation": "13 April 1919, Amritsar.",
+     "why_predicted": "History: 2-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-11",
+     "topic": "History",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The first President of the Indian National Congress was",
+     "options": [
+      "Dadabhai Naoroji",
+      "W C Bonnerjee",
+      "A O Hume",
+      "Surendranath Banerjee"
+     ],
+     "answer": 1,
+     "explanation": "1885, Bombay.",
+     "why_predicted": "History: 2-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-12",
+     "topic": "History",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Bengal was partitioned in 1905 by",
+     "options": [
+      "Lord Minto",
+      "Lord Ripon",
+      "Lord Curzon",
+      "Lord Hardinge"
+     ],
+     "answer": 2,
+     "explanation": "Curzon.",
+     "why_predicted": "History: 2-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-13",
+     "topic": "Geography",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Loktak Lake is in",
+     "options": [
+      "Assam",
+      "Mizoram",
+      "Tripura",
+      "Manipur"
+     ],
+     "answer": 3,
+     "explanation": "Phumdis.",
+     "why_predicted": "Geography: 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-14",
+     "topic": "Geography",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Mawsynram, one of the wettest places on Earth, is in",
+     "options": [
+      "Meghalaya",
+      "Assam",
+      "Sikkim",
+      "Arunachal Pradesh"
+     ],
+     "answer": 0,
+     "explanation": "Khasi Hills.",
+     "why_predicted": "Geography: 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-15",
+     "topic": "Geography",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The smallest state of India by area is",
+     "options": [
+      "Sikkim",
+      "Goa",
+      "Tripura",
+      "Manipur"
+     ],
+     "answer": 1,
+     "explanation": "Goa.",
+     "why_predicted": "Geography: 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-16",
+     "topic": "Polity",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The Supreme Commander of the Indian Armed Forces is the",
+     "options": [
+      "Prime Minister",
+      "Defence Minister",
+      "President",
+      "Chief of Defence Staff"
+     ],
+     "answer": 2,
+     "explanation": "Article 53.",
+     "why_predicted": "Polity: 1-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-17",
+     "topic": "Polity",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The ex-officio Chairman of the Rajya Sabha is the",
+     "options": [
+      "President",
+      "Speaker",
+      "Prime Minister",
+      "Vice-President"
+     ],
+     "answer": 3,
+     "explanation": "Article 64.",
+     "why_predicted": "Polity: 1-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-18",
+     "topic": "Science",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Mach number is the ratio of an object's speed to the speed of",
+     "options": [
+      "sound",
+      "light",
+      "wind",
+      "the Earth's rotation"
+     ],
+     "answer": 0,
+     "explanation": "Mach 1 = speed of sound.",
+     "why_predicted": "General Science: 4-7 per shift in 2025. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-19",
+     "topic": "Science",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The ozone layer lies mainly in the",
+     "options": [
+      "troposphere",
+      "stratosphere",
+      "mesosphere",
+      "thermosphere"
+     ],
+     "answer": 1,
+     "explanation": "15-35 km.",
+     "why_predicted": "General Science: 4-7 per shift in 2025. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-20",
+     "topic": "Science",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Insulin is secreted by the",
+     "options": [
+      "liver",
+      "thyroid",
+      "pancreas",
+      "kidney"
+     ],
+     "answer": 2,
+     "explanation": "Islets of Langerhans.",
+     "why_predicted": "General Science: 4-7 per shift in 2025. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-21",
+     "topic": "Science",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Rickets is caused by deficiency of",
+     "options": [
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin B1",
+      "Vitamin D"
+     ],
+     "answer": 3,
+     "explanation": "Rickets.",
+     "why_predicted": "General Science: 4-7 per shift in 2025. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-22",
+     "topic": "Economy",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "GST was introduced in India on",
+     "options": [
+      "1 July 2017",
+      "1 April 2016",
+      "8 November 2016",
+      "1 January 2018"
+     ],
+     "answer": 0,
+     "explanation": "GST.",
+     "why_predicted": "Economy: 0-1 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.3,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-23",
+     "topic": "Sports",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The Ranji Trophy is associated with",
+     "options": [
+      "football",
+      "cricket",
+      "hockey",
+      "badminton"
+     ],
+     "answer": 1,
+     "explanation": "Domestic first-class cricket.",
+     "why_predicted": "Sports: 0-2 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.35,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-24",
+     "topic": "Awards and Honours",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "The Pulitzer Prize is given mainly for",
+     "options": [
+      "cinema",
+      "science",
+      "journalism and literature",
+      "peace"
+     ],
+     "answer": 2,
+     "explanation": "USA, Columbia University.",
+     "why_predicted": "Static GK (awards, organisations) every shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.3,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "GA-25",
+     "topic": "Environment",
+     "subtopic": "Static",
+     "difficulty": "medium",
+     "question": "Project Elephant was launched in",
+     "options": [
+      "1973",
+      "1985",
+      "2002",
+      "1992"
+     ],
+     "answer": 3,
+     "explanation": "Centrally sponsored scheme.",
+     "why_predicted": "Environment items in 2024-II and 2025 papers. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.35,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Numerical Ability",
+   "questions": [
+    {
+     "id": "NUM-01",
+     "topic": "Profit and Loss",
+     "subtopic": "Mark-up and discount",
+     "difficulty": "medium",
+     "question": "A shopkeeper marks his goods 50% above the cost price and allows a discount of 25%. His overall profit or loss per cent is",
+     "options": [
+      "12.5% profit",
+      "25% profit",
+      "14.5% profit",
+      "12.5% loss"
+     ],
+     "answer": 0,
+     "explanation": "(1 + 50/100)(1 - 25/100) = 9/8, so 12.5% profit.",
+     "why_predicted": "Profit and Loss: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-02",
+     "topic": "Profit and Loss",
+     "subtopic": "CP of x = SP of y",
+     "difficulty": "medium",
+     "question": "The cost price of 30 articles is equal to the selling price of 24 articles. The profit or loss per cent is",
+     "options": [
+      "20% profit",
+      "25% profit",
+      "25% loss",
+      "6% profit"
+     ],
+     "answer": 1,
+     "explanation": "Gain = (30 - 24)/24 x 100 = 25%.",
+     "why_predicted": "Profit and Loss: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-03",
+     "topic": "Percentage",
+     "subtopic": "Price-consumption",
+     "difficulty": "medium",
+     "question": "The price of rice rises by 15%. By how much per cent must a family cut its consumption so that its expenditure does not change?",
+     "options": [
+      "15%",
+      "10%",
+      "13 1/23%",
+      "20%"
+     ],
+     "answer": 2,
+     "explanation": "Cut = 15/(100 + 15) x 100.",
+     "why_predicted": "Percentage: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.65,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-04",
+     "topic": "Simple and Compound Interest",
+     "subtopic": "CI - SI for 2 years",
+     "difficulty": "medium",
+     "question": "What is the difference between the compound interest and the simple interest on Rs 10000 for 2 years at 8% per annum (compounded annually)?",
+     "options": [
+      "Rs 128",
+      "Rs 800",
+      "Rs 89",
+      "Rs 64"
+     ],
+     "answer": 3,
+     "explanation": "For 2 years, CI - SI = P(r/100)^2 = 10000 x (8/100)^2 = 64.",
+     "why_predicted": "Simple and Compound Interest: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.7,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-05",
+     "topic": "Simple and Compound Interest",
+     "subtopic": "SI rate",
+     "difficulty": "easy",
+     "question": "A sum of Rs 5000 amounts to Rs 5800 in 4 years at simple interest. The rate of interest per annum is",
+     "options": [
+      "4%",
+      "6%",
+      "3%",
+      "8%"
+     ],
+     "answer": 0,
+     "explanation": "SI = 800; rate = 800 x 100/(5000 x 4) = 4%.",
+     "why_predicted": "Simple and Compound Interest: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.7,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-06",
+     "topic": "Time Speed and Distance",
+     "subtopic": "Train and platform",
+     "difficulty": "medium",
+     "question": "A train 200 m long, running at 54 km/h, crosses a platform in 30 seconds. The length of the platform is",
+     "options": [
+      "450 m",
+      "250 m",
+      "300 m",
+      "220 m"
+     ],
+     "answer": 1,
+     "explanation": "Speed = 54 x 5/18 = 15 m/s; distance = 450 m; platform = 450 - 200.",
+     "why_predicted": "Time Speed and Distance: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-07",
+     "topic": "Time Speed and Distance",
+     "subtopic": "Boats and streams",
+     "difficulty": "medium",
+     "question": "A boat goes 48 km downstream in 3 hours and returns the same distance upstream in 6 hours. The speed of the boat in still water is",
+     "options": [
+      "16 km/h",
+      "8 km/h",
+      "12 km/h",
+      "4 km/h"
+     ],
+     "answer": 2,
+     "explanation": "Downstream 16, upstream 8; still water = (16 + 8)/2 = 12.",
+     "why_predicted": "Time Speed and Distance: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-08",
+     "topic": "Time Speed and Distance",
+     "subtopic": "Late and early",
+     "difficulty": "medium",
+     "question": "Walking at 6 km/h a cadet reaches the parade ground 10 minutes late; at 8 km/h he reaches 5 minutes early. The distance is",
+     "options": [
+      "8 km",
+      "12 km",
+      "5 km",
+      "6 km"
+     ],
+     "answer": 3,
+     "explanation": "d/6 - d/8 = (10+5)/60 h, so d = 6 km.",
+     "why_predicted": "Time Speed and Distance: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.75,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-09",
+     "topic": "Time and Work",
+     "subtopic": "Working together",
+     "difficulty": "easy",
+     "question": "A can finish a job in 12 days and B in 24 days. Working together they will finish it in",
+     "options": [
+      "8 days",
+      "18 days",
+      "10 days",
+      "7 days"
+     ],
+     "answer": 0,
+     "explanation": "1/12 + 1/24 = 1/8 per day.",
+     "why_predicted": "Time and Work: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.7,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-10",
+     "topic": "Time and Work",
+     "subtopic": "Pipes and cisterns",
+     "difficulty": "medium",
+     "question": "Pipes A and B fill a tank in 12 and 15 hours; pipe C empties it in 20 hours. If all three are opened together, the tank fills in",
+     "options": [
+      "20/3 hours",
+      "10 hours",
+      "11 hours",
+      "20 hours"
+     ],
+     "answer": 1,
+     "explanation": "1/12 + 1/15 - 1/20 = 0.1 per hour.",
+     "why_predicted": "Time and Work: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.7,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-11",
+     "topic": "Mixtures and Alligation",
+     "subtopic": "Mixing two varieties",
+     "difficulty": "medium",
+     "question": "In what ratio must rice at Rs 40/kg be mixed with rice at Rs 60/kg so that the mixture is worth Rs 47/kg?",
+     "options": [
+      "7:13",
+      "13:8",
+      "13:7",
+      "1:1"
+     ],
+     "answer": 2,
+     "explanation": "Alligation: (60 - 47) : (47 - 40).",
+     "why_predicted": "Mixtures and Alligation: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-12",
+     "topic": "Ratio and Proportion",
+     "subtopic": "Division in a ratio",
+     "difficulty": "easy",
+     "question": "Rs 7500 is divided among P, Q and R in the ratio 4:5:6. Q's share is",
+     "options": [
+      "Rs 2000",
+      "Rs 3000",
+      "Rs 2700",
+      "Rs 2500"
+     ],
+     "answer": 3,
+     "explanation": "Q = 5/15 of 7500.",
+     "why_predicted": "Ratio and Proportion: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-13",
+     "topic": "Average",
+     "subtopic": "Replacement",
+     "difficulty": "medium",
+     "question": "The average weight of 15 cadets increases by 2 kg when a cadet weighing 55 kg is replaced by a new one. The new cadet's weight is",
+     "options": [
+      "85 kg",
+      "57 kg",
+      "100 kg",
+      "80 kg"
+     ],
+     "answer": 0,
+     "explanation": "Increase in total = 15 x 2 = 30; new = 55 + 30.",
+     "why_predicted": "Average: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-14",
+     "topic": "Mensuration",
+     "subtopic": "Path around a rectangle",
+     "difficulty": "medium",
+     "question": "A rectangular parade ground 60 m x 40 m has a path 2 m wide running all around it on the outside. The area of the path is",
+     "options": [
+      "384 m^2",
+      "416 m^2",
+      "432 m^2",
+      "400 m^2"
+     ],
+     "answer": 1,
+     "explanation": "(60+4)(40+4) - 60x40 = 416.",
+     "why_predicted": "Mensuration: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.65,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-15",
+     "topic": "Mensuration",
+     "subtopic": "Cylinder volume",
+     "difficulty": "easy",
+     "question": "The volume of a cylinder of radius 3.5 cm and height 10 cm is (take pi = 22/7)",
+     "options": [
+      "220 cm^3",
+      "770 cm^3",
+      "385 cm^3",
+      "110 cm^3"
+     ],
+     "answer": 2,
+     "explanation": "V = pi r^2 h = 22/7 x 3.5^2 x 10.",
+     "why_predicted": "Mensuration: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.65,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-16",
+     "topic": "Number System",
+     "subtopic": "HCF and LCM",
+     "difficulty": "medium",
+     "question": "The HCF of two numbers is 8 and their LCM is 112. If one number is 16, the other is",
+     "options": [
+      "16",
+      "15",
+      "64",
+      "56"
+     ],
+     "answer": 3,
+     "explanation": "Product = HCF x LCM = 896; other = 896/16 = 56.",
+     "why_predicted": "Number System: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-17",
+     "topic": "Simplification",
+     "subtopic": "BODMAS",
+     "difficulty": "easy",
+     "question": "Simplify: 225 / 15 x 6 - 4",
+     "options": [
+      "86",
+      "-1.5",
+      "94",
+      "30"
+     ],
+     "answer": 0,
+     "explanation": "Division and multiplication left to right: 225/15 = 15, x 6 = 90, - 4.",
+     "why_predicted": "Simplification: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-18",
+     "topic": "Probability",
+     "subtopic": "Dice and balls",
+     "difficulty": "medium",
+     "question": "A bag has 3 red and 5 green balls. Two balls are drawn at random. The probability that both are red is",
+     "options": [
+      "3/14",
+      "3/28",
+      "17/126",
+      "25/28"
+     ],
+     "answer": 1,
+     "explanation": "C(3,2)/C(8,2) = 3/28.",
+     "why_predicted": "Probability: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-19",
+     "topic": "Clock",
+     "subtopic": "Angle between hands",
+     "difficulty": "easy",
+     "question": "What is the angle between the hour and minute hands of a clock at 2:20?",
+     "options": [
+      "60°",
+      "65°",
+      "50°",
+      "35°"
+     ],
+     "answer": 2,
+     "explanation": "|30 x 2 - 5.5 x 20| = 50°.",
+     "why_predicted": "Clock: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "NUM-20",
+     "topic": "Problems on Ages",
+     "subtopic": "Ratio of ages",
+     "difficulty": "medium",
+     "question": "A father is 4 times as old as his son. After 6 years, he will be 2.5 times as old as his son. The father's present age is",
+     "options": [
+      "28 years",
+      "21 years",
+      "30 years",
+      "24 years"
+     ],
+     "answer": 3,
+     "explanation": "Son = s: 4s + 6 = 2.5(s + 6) gives s = 6.",
+     "why_predicted": "Problems on Ages: asked in almost every 2021-2025 shift (book trend table). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Reasoning and Military Aptitude",
+   "questions": [
+    {
+     "id": "REA-01",
+     "topic": "Coding-Decoding",
+     "subtopic": "Opposite letters",
+     "difficulty": "medium",
+     "question": "If MISSILE is coded as NRHHROV, then TARGET is coded as",
+     "options": [
+      "GZITVG",
+      "GVTIZG",
+      "UBSHFU",
+      "FYHSUF"
+     ],
+     "answer": 0,
+     "explanation": "Each letter is replaced by its opposite letter (A-Z, B-Y, C-X ...).",
+     "why_predicted": "Coding-decoding 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-02",
+     "topic": "Blood Relations",
+     "subtopic": "Relation",
+     "difficulty": "medium",
+     "question": "A is the brother of B. C is the father of A. D is the brother of E. E is the daughter of B. How is C related to D?",
+     "options": [
+      "Father",
+      "Grandfather",
+      "Uncle",
+      "Brother"
+     ],
+     "answer": 1,
+     "explanation": "E and D are B's children; C is B's father, so C is D's grandfather.",
+     "why_predicted": "Blood relation up to 4 in 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.65,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-03",
+     "topic": "Venn Diagram",
+     "subtopic": "Class relationship",
+     "difficulty": "easy",
+     "question": "Select the Venn diagram that best represents the relationship among the following classes.\n\nRafale, Fighter aircraft, Aircraft",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 2,
+     "explanation": "Rafale, Fighter aircraft, Aircraft: one class lies wholly inside the second, which lies wholly inside the third.",
+     "why_predicted": "Venn diagram: 3 in almost every 2021-2025 shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "venn-3",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"38\" cy=\"50\" r=\"30\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"38\" cy=\"50\" r=\"14\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"95\" cy=\"50\" r=\"18\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"60\" cy=\"50\" r=\"45\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"42\" cy=\"50\" r=\"15\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"78\" cy=\"50\" r=\"15\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"60\" cy=\"50\" r=\"44\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"50\" r=\"29\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"50\" r=\"14\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"48\" cy=\"40\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"72\" cy=\"40\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"62\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>"
+     ]
+    },
+    {
+     "id": "REA-04",
+     "topic": "Coding-Decoding",
+     "subtopic": "Letter shift",
+     "difficulty": "easy",
+     "question": "In a certain code language, PILOT is written as SLORW. How will DEFEND be written in that language?",
+     "options": [
+      "HIJIRH",
+      "ABCBKA",
+      "GQHIHG",
+      "GHIHQG"
+     ],
+     "answer": 3,
+     "explanation": "Each letter is moved 3 place(s) forward.",
+     "why_predicted": "Coding-decoding 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-05",
+     "topic": "Series",
+     "subtopic": "Number series",
+     "difficulty": "medium",
+     "question": "Find the missing number in the series:\n\n3, 8, 18, ?, 78, 158, 318",
+     "options": [
+      "38",
+      "39",
+      "36",
+      "42"
+     ],
+     "answer": 0,
+     "explanation": "Rule: each term = previous x 2 + 2.",
+     "why_predicted": "Series 2-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-06",
+     "topic": "Venn Diagram",
+     "subtopic": "Class relationship",
+     "difficulty": "easy",
+     "question": "Select the Venn diagram that best represents the relationship among the following classes.\n\nWheat, Cereal, Milk",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 1,
+     "explanation": "Wheat, Cereal, Milk: one class lies inside another, and the third class is unrelated to both.",
+     "why_predicted": "Venn diagram: 3 in almost every 2021-2025 shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.85,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "venn-3",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"60\" cy=\"50\" r=\"45\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"42\" cy=\"50\" r=\"15\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"78\" cy=\"50\" r=\"15\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"38\" cy=\"50\" r=\"30\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"38\" cy=\"50\" r=\"14\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"95\" cy=\"50\" r=\"18\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"60\" cy=\"50\" r=\"44\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"50\" r=\"29\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"50\" r=\"14\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 100\"><rect width=\"120\" height=\"100\" fill=\"#fff\"/><circle cx=\"48\" cy=\"40\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"72\" cy=\"40\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /><circle cx=\"60\" cy=\"62\" r=\"26\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\" /></svg>"
+     ]
+    },
+    {
+     "id": "REA-07",
+     "topic": "Analogy",
+     "subtopic": "Word analogy",
+     "difficulty": "easy",
+     "question": "Select the option that completes the analogy.\n\nSonar : Sound :: Radar : ?",
+     "options": [
+      "Light",
+      "Heat",
+      "Radio waves",
+      "Water"
+     ],
+     "answer": 2,
+     "explanation": "What each device uses.",
+     "why_predicted": "Analogy 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-08",
+     "topic": "Classification",
+     "subtopic": "Odd one out",
+     "difficulty": "easy",
+     "question": "Select the odd one out.",
+     "options": [
+      "Brigadier",
+      "Colonel",
+      "Major",
+      "Commodore"
+     ],
+     "answer": 3,
+     "explanation": "Commodore is a Navy rank; the rest are Army ranks.",
+     "why_predicted": "Classification 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-09",
+     "topic": "Mirror Image",
+     "subtopic": "Water image",
+     "difficulty": "medium",
+     "question": "Select the correct water image of the given figure (water surface below it).",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 0,
+     "explanation": "A water image flips the figure upside down (top and bottom swap); left and right stay the same.",
+     "why_predicted": "Mirror/water images in 2024-II and 2025-I. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "water-image",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 110\"><rect width=\"200\" height=\"110\" fill=\"#fff\"/><text x=\"100\" y=\"45\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#000\">PK5LG</text><line x1=\"10\" y1=\"62\" x2=\"190\" y2=\"62\" stroke=\"#1565c0\" stroke-width=\"3\"/><text x=\"190\" y=\"85\" font-size=\"13\" text-anchor=\"end\" fill=\"#1565c0\">water</text></svg>",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 60\"><rect width=\"160\" height=\"60\" fill=\"#fff\"/><g transform=\"translate(0,60) scale(1,-1)\"><text x=\"80\" y=\"42\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#000\">PK5LG</text></g></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 60\"><rect width=\"160\" height=\"60\" fill=\"#fff\"/><g transform=\"translate(160,0) scale(-1,1)\"><text x=\"80\" y=\"42\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#000\">PK5LG</text></g></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 60\"><rect width=\"160\" height=\"60\" fill=\"#fff\"/><g transform=\"rotate(180 80 30)\"><text x=\"80\" y=\"42\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#000\">PK5LG</text></g></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 160 60\"><rect width=\"160\" height=\"60\" fill=\"#fff\"/><g><text x=\"80\" y=\"42\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" text-anchor=\"middle\" fill=\"#000\">PK5LG</text></g></svg>"
+     ]
+    },
+    {
+     "id": "REA-10",
+     "topic": "Ranking and Order",
+     "subtopic": "Total from ranks",
+     "difficulty": "easy",
+     "question": "In a row of cadets, Vikram is 16th from the front and 30th from the back. How many cadets are in the row?",
+     "options": [
+      "46",
+      "45",
+      "44",
+      "47"
+     ],
+     "answer": 1,
+     "explanation": "Total = 16 + 30 - 1 = 45.",
+     "why_predicted": "Order and ranking 1-2 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.45,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-11",
+     "topic": "Direction Sense",
+     "subtopic": "Distance and direction",
+     "difficulty": "medium",
+     "question": "Kabir walks 8 km towards West, then turns right and walks 8 km, then turns left and walks 4 km, then turns right and walks 8 km. How far and in which direction is he/she from the starting point?",
+     "options": [
+      "20 km, South-East",
+      "28 km, North-West",
+      "20 km, North-West",
+      "20 km, North-East"
+     ],
+     "answer": 2,
+     "explanation": "Net displacement: 12 km West, 16 km North; distance = sqrt(144 + 256) = 20 km.",
+     "why_predicted": "Direction 1-2 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-12",
+     "topic": "Embedded Figures",
+     "subtopic": "Hidden figure",
+     "difficulty": "medium",
+     "question": "Select the option figure in which the given figure X is embedded as one of its parts (rotation is not allowed).",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 3,
+     "explanation": "Only the correct option contains figure X in exactly the same size and orientation; the others contain its mirror image, a rotated copy or a copy with one segment changed.",
+     "why_predicted": "Embedded figures in 2023-I and 2024-I. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.35,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "embedded",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 80 80\"><rect width=\"80\" height=\"80\" fill=\"#fff\"/><polyline points=\"16,32 32,16 64,16 64,48 48,48\" stroke=\"#000\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"74\" y1=\"58\" x2=\"42\" y2=\"10\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"74\" y1=\"10\" x2=\"26\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58\" y1=\"26\" x2=\"74\" y2=\"26\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"74,58 58,42 26,42 26,74 42,74\" stroke=\"#000\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"90\" y1=\"74\" x2=\"42\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"42\" y1=\"26\" x2=\"10\" y2=\"58\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58\" y1=\"58\" x2=\"26\" y2=\"42\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"26\" y1=\"10\" x2=\"10\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"26,10 42,26 42,58 10,58 10,42\" stroke=\"#000\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"90\" y1=\"26\" x2=\"58\" y2=\"42\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"26\" y1=\"10\" x2=\"26\" y2=\"58\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"58\" y1=\"90\" x2=\"26\" y2=\"74\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"74\" y1=\"90\" x2=\"58\" y2=\"26\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"10,26 26,10 58,10 74,42 42,42\" stroke=\"#000\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"10\" y1=\"90\" x2=\"74\" y2=\"42\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"42\" y1=\"26\" x2=\"10\" y2=\"90\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"90\" y1=\"74\" x2=\"10\" y2=\"58\" stroke=\"#000\" stroke-width=\"2\"/><line x1=\"42\" y1=\"58\" x2=\"90\" y2=\"26\" stroke=\"#000\" stroke-width=\"2\"/><polyline points=\"42,42 58,26 90,26 90,58 74,58\" stroke=\"#000\" stroke-width=\"2.5\" fill=\"none\" stroke-linejoin=\"round\"/></svg>"
+     ]
+    },
+    {
+     "id": "REA-13",
+     "topic": "Alphabet Test",
+     "subtopic": "Rearranging letters",
+     "difficulty": "medium",
+     "question": "If the letters of the word VALOUR are arranged in alphabetical order, how many letters will remain in the same position?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "0"
+     ],
+     "answer": 0,
+     "explanation": "Sorted: ALORUV; letters in the same position: 1.",
+     "why_predicted": "Alphabet test in 2025-I. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.35,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-14",
+     "topic": "Clock and Calendar",
+     "subtopic": "Day after n days",
+     "difficulty": "medium",
+     "question": "If 26 May 2025 was a Monday, what day of the week was it 50 days later?",
+     "options": [
+      "Wednesday",
+      "Tuesday",
+      "Thursday",
+      "Monday"
+     ],
+     "answer": 1,
+     "explanation": "50 days = 7 weeks + 1 odd days; move 1 day(s) forward.",
+     "why_predicted": "Clock and calendar 1-2 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-15",
+     "topic": "Figure Series",
+     "subtopic": "Rotation and movement",
+     "difficulty": "medium",
+     "question": "Select the figure that will come next in the following figure series.",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 2,
+     "explanation": "The arrow turns 90° clockwise at each step and the black dot moves one corner clockwise. Applying both rules to the fourth figure gives the answer.",
+     "why_predicted": "Non-verbal series 1-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.5,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "figure-series",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 100\"><rect width=\"500\" height=\"100\" fill=\"#fff\"/><g transform=\"translate(0,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"50.0\" y2=\"74.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"45.0,65.3 50.0,74.0 55.0,65.3\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"18\" cy=\"82\" r=\"7\" fill=\"#000\"/></g><g transform=\"translate(100,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"74.0\" y1=\"50.0\" x2=\"26.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"34.7,45.0 26.0,50.0 34.7,55.0\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"18\" cy=\"18\" r=\"7\" fill=\"#000\"/></g><g transform=\"translate(200,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"50.0\" y1=\"74.0\" x2=\"50.0\" y2=\"26.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"55.0,34.7 50.0,26.0 45.0,34.7\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"#000\"/></g><g transform=\"translate(300,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"26.0\" y1=\"50.0\" x2=\"74.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"65.3,55.0 74.0,50.0 65.3,45.0\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"82\" cy=\"82\" r=\"7\" fill=\"#000\"/></g><g transform=\"translate(400,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><text x=\"50\" y=\"62\" font-size=\"36\" text-anchor=\"middle\" fill=\"#000\">?</text></g></svg>",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"74.0\" y1=\"50.0\" x2=\"26.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"34.7,45.0 26.0,50.0 34.7,55.0\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"18\" cy=\"82\" r=\"7\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"50.0\" y2=\"74.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"45.0,65.3 50.0,74.0 55.0,65.3\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"18\" cy=\"18\" r=\"7\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"50.0\" y1=\"26.0\" x2=\"50.0\" y2=\"74.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"45.0,65.3 50.0,74.0 55.0,65.3\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"18\" cy=\"82\" r=\"7\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"26.0\" y1=\"50.0\" x2=\"74.0\" y2=\"50.0\" stroke=\"#000\" stroke-width=\"3\"/><polyline points=\"65.3,55.0 74.0,50.0 65.3,45.0\" stroke=\"#000\" stroke-width=\"3\" fill=\"none\"/><circle cx=\"82\" cy=\"82\" r=\"7\" fill=\"#000\"/></svg>"
+     ]
+    },
+    {
+     "id": "REA-16",
+     "topic": "Series",
+     "subtopic": "Letter clusters",
+     "difficulty": "medium",
+     "question": "Select the letter-cluster that comes next:\n\nKRN, JTL, IVJ, HXH, ?",
+     "options": [
+      "GAF",
+      "FBD",
+      "FZG",
+      "GZF"
+     ],
+     "answer": 3,
+     "explanation": "Positions move by -1, +2, -2 respectively.",
+     "why_predicted": "Series 2-3 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-17",
+     "topic": "Syllogism",
+     "subtopic": "Two statements",
+     "difficulty": "medium",
+     "question": "Read the statements and decide which conclusion(s) follow.\n\nAll tanks are vehicles. No vehicle is a ship.\nI. No tank is a ship.\nII. Some ships are tanks.",
+     "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+     ],
+     "answer": 0,
+     "explanation": "All tanks are vehicles and no vehicle is a ship, so no tank is a ship.",
+     "why_predicted": "Syllogism appeared 2021-2024 but not since 2024-II: low confidence. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.25,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-18",
+     "topic": "Paper Folding",
+     "subtopic": "Fold and punch",
+     "difficulty": "medium",
+     "question": "A square sheet of paper is folded along the vertical line (right half onto left half) and then a hole is punched as shown. How will the sheet look when it is unfolded?",
+     "options": [
+      "Figure A",
+      "Figure B",
+      "Figure C",
+      "Figure D"
+     ],
+     "answer": 0,
+     "explanation": "Unfolding: the hole is reflected across the vertical fold, giving two holes side by side at the same height.",
+     "why_predicted": "Paper folding/cutting is in the AFCAT figure syllabus (book Section B). AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.3,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "paper-folding",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 100\"><rect width=\"230\" height=\"100\" fill=\"#fff\"/><g><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><line x1=\"50\" y1=\"5\" x2=\"50\" y2=\"95\" stroke=\"#000\" stroke-width=\"2\" stroke-dasharray=\"5,4\"/><path d=\"M80 40 Q60 20 40 40\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><polyline points=\"44,31 40,40 49,41\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/></g><g transform=\"translate(130,0)\"><rect x=\"5\" y=\"5\" width=\"45\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"25\" cy=\"70\" r=\"6\" fill=\"#000\"/></g></svg>",
+     "option_figures": [
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"25\" cy=\"70\" r=\"6\" fill=\"#000\"/><circle cx=\"75\" cy=\"70\" r=\"6\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"25\" cy=\"70\" r=\"6\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"25\" cy=\"70\" r=\"6\" fill=\"#000\"/><circle cx=\"25\" cy=\"30\" r=\"6\" fill=\"#000\"/></svg>",
+      "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><rect width=\"100\" height=\"100\" fill=\"#fff\"/><rect x=\"5\" y=\"5\" width=\"90\" height=\"90\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><circle cx=\"25\" cy=\"70\" r=\"6\" fill=\"#000\"/><circle cx=\"75\" cy=\"70\" r=\"6\" fill=\"#000\"/><circle cx=\"25\" cy=\"30\" r=\"6\" fill=\"#000\"/><circle cx=\"75\" cy=\"30\" r=\"6\" fill=\"#000\"/></svg>"
+     ]
+    },
+    {
+     "id": "REA-19",
+     "topic": "Mathematical Reasoning",
+     "subtopic": "Missing number grid",
+     "difficulty": "medium",
+     "question": "Find the missing number:\n\n2 2 8\n8 7 113\n8 8 ?",
+     "options": [
+      "129",
+      "128",
+      "125",
+      "64"
+     ],
+     "answer": 1,
+     "explanation": "In each row, third = a^2 + b^2.",
+     "why_predicted": "Missing number in 2024-II and 2025-I. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.4,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-20",
+     "topic": "Classification",
+     "subtopic": "Odd one out",
+     "difficulty": "easy",
+     "question": "Select the odd one out.",
+     "options": [
+      "Mercury",
+      "Venus",
+      "Moon",
+      "Mars"
+     ],
+     "answer": 2,
+     "explanation": "The Moon is a satellite; the rest are planets.",
+     "why_predicted": "Classification 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-21",
+     "topic": "Cube and Dice",
+     "subtopic": "Opposite face",
+     "difficulty": "medium",
+     "question": "Two different positions of the same dice are shown. Which number is on the face opposite to 2?",
+     "options": [
+      "1",
+      "5",
+      "3",
+      "4"
+     ],
+     "answer": 3,
+     "explanation": "Faces seen next to 2 are 1, 6, 5 and 3. A face is never adjacent to its opposite, so the only number left, 4, is opposite 2.",
+     "why_predicted": "Cube and dice in 2022 papers and 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.35,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ],
+     "qtype": "dice",
+     "figure": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 105\"><rect width=\"220\" height=\"105\" fill=\"#fff\"/><polygon points=\"50,10 90,30 50,50 10,30\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"10,30 50,50 50,95 10,75\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"50,50 90,30 90,75 50,95\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><text x=\"50\" y=\"36\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">2</text><text x=\"30\" y=\"68\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">1</text><text x=\"70\" y=\"68\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">6</text><polygon points=\"165,10 205,30 165,50 125,30\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"125,30 165,50 165,95 125,75\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><polygon points=\"165,50 205,30 205,75 165,95\" stroke=\"#000\" stroke-width=\"2\" fill=\"none\"/><text x=\"165\" y=\"36\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">2</text><text x=\"145\" y=\"68\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">5</text><text x=\"185\" y=\"68\" font-size=\"17\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#000\">3</text></svg>"
+    },
+    {
+     "id": "REA-22",
+     "topic": "Analogy",
+     "subtopic": "Word analogy",
+     "difficulty": "easy",
+     "question": "Select the option that completes the analogy.\n\nSquadron : Aircraft :: Fleet : ?",
+     "options": [
+      "Ships",
+      "Soldiers",
+      "Tanks",
+      "Pilots"
+     ],
+     "answer": 0,
+     "explanation": "Collective noun.",
+     "why_predicted": "Analogy 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-23",
+     "topic": "Analogy",
+     "subtopic": "Number analogy",
+     "difficulty": "medium",
+     "question": "11 : 132 :: 7 : ?",
+     "options": [
+      "63",
+      "56",
+      "55",
+      "49"
+     ],
+     "answer": 1,
+     "explanation": "Rule: n^2 + n.",
+     "why_predicted": "Analogy 2-5 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-24",
+     "topic": "Mathematical Operations",
+     "subtopic": "Symbol substitution",
+     "difficulty": "medium",
+     "question": "If '@' means 'x', '#' means '+', '$' means '-', '%' means '/', find the value of:\n\n12 % 4 $ 2 # 8 @ 20",
+     "options": [
+      "164",
+      "159",
+      "161",
+      "322"
+     ],
+     "answer": 2,
+     "explanation": "Replace the symbols and apply BODMAS: 12 / 4 - 2 + 8 x 20 = 161.",
+     "why_predicted": "Mathematical operations up to 3 in 2025-II. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.55,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    },
+    {
+     "id": "REA-25",
+     "topic": "Coding-Decoding",
+     "subtopic": "Reverse and shift",
+     "difficulty": "medium",
+     "question": "In a certain code, TANKER is written as TGMPCV. How is ROCKET written in that code?",
+     "options": [
+      "TQEMGV",
+      "RCIAMP",
+      "WHNFRU",
+      "VGMEQT"
+     ],
+     "answer": 3,
+     "explanation": "The word is written in reverse order and each letter is moved 2 place(s) forward.",
+     "why_predicted": "Coding-decoding 1-4 per shift. AFCAT All in One solved papers 2021-2025 (user's my_resources) (trend table and full papers).",
+     "confidence": 0.6,
+     "sources": [
+      "AFCAT All in One solved papers 2021-2025 (user's my_resources)"
+     ]
+    }
+   ]
+  }
+ ]
+}
