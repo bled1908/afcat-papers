@@ -1,5 +1,13 @@
 [
   {
+    "id": "2026-12-22",
+    "exam": "AFCAT 01/2027",
+    "generated_at": "2026-12-22T16:51:38+00:00",
+    "summary": "Daily paper for 22 Dec. Same 30/25/20/25 EdCIL template on the 20-paper corpus, with 7 picture questions in Reasoning (Venn, water image, embedded, figure series, paper folding, dice). GA news: the IAF's planned AoN for 180-200 Tejas Mk-2 (ADA design, GE F414), ICGS 'Aparajit' from Goa Shipyard, and the SCALP (Storm Shadow) Mk II programme.",
+    "questions": 100,
+    "avg_confidence": 0.605
+  },
+  {
     "id": "2026-12-21",
     "exam": "AFCAT 01/2027",
     "generated_at": "2026-12-21T05:59:51+00:00",
